@@ -1,0 +1,75 @@
+# Reimbursement Accounts
+
+## FlexElect Program
+The FlexElect program for state employees lets you set aside part of your monthly wages in a "Reimbursement Account" to pay for certain expenses. FlexElect offers two types of reimbursement accounts: a "Medical Account" and a "Dependent Care Account."
+[What is FlexElect](https://www.calhr.ca.gov/Documents/flexelect-flyer.pdf#search=medical%20account)
+
+Things to note when enrolling in a reimbursement Account
+- Estimate expenses conservatively. It's better to underestimate costs than overestimate. If you overestimate how much you expect to spend on eligible expenses, you'll end up with more money in your account than you can claim for reimbursement. Leftover funds cannot be carried over to the following year.
+- Meet the deadline for claims. The deadline to submit claims for expenses incurred in the current plan year is June 30.
+
+### Medical Account
+With a Medical Reimbursement Account, you can set aside money from your paycheck to pay for health care expenses not covered by your insurance. The money you set aside is exempt from taxation, so you end up owing fewer taxes on your income.
+
+[Overview & Eligible Medical Account Expenses](https://www.calhr.ca.gov/employees/Pages/reimbursement-accounts-medical.aspx)
+
+If you enroll in a Medical Reimbursement Account, your contributions to it must be:
+- At least $10 per month, and
+- No more than $2,750 per person per year. (This is a change from prior years.) 
+
+In other words, over a 12-month period you may contribute a minimum of $10 per month up to a maximum of $229.16 per month. If you enroll mid-year, you may contribute more than $229.16 per month as long as you don't exceed the $2,750 annual maximum. 
+
+Once the plan year starts (January 1st), you cannot change your monthly deduction amount except in limited circumstances called "permitting events."
+
+### Dependent Care
+A dependent care account is for paying daycare expenses. This account does not cover medical expenses for your dependents. The money you contribute to a dependent care account is not taxable, which means you'll pay less taxes than you would if this money is counted as taxable income.
+[Overview & Eligible Dependent Care Expenses](https://www.calhr.ca.gov/employees/Pages/reimbursement-accounts-dependent-care.aspx)
+
+#### Annual Limits on Dependent Care Deductions
+If you enroll in a dependent care reimbursement account, your contributions to it must be:
+
+At least $20 per month, and
+No more than $5,000 per year per household ($2,500 for a married individual filing a separate tax return).
+In other words, over a 12-month period you may contribute a minimum of $20 per month up to a maximum of $416.66 per month (or $208.33 if you're married and filing a separate tax return). If you enroll mid-year, you may contribute more than $416.66 per month (up to the applicable annual household limit).
+
+If you earn more than $120,000 in prior tax year, you're considered a "highly compensated employee" under IRS rules and may be subject to a lower maximum contribution than listed above. This program can't determine your maximum contribution until all enrollment documents have been processed (typically February or March). CalHR will notify you if it was determined that you must reduct your contribution amount.
+
+# Employee Assistance Program
+Employer-paid program offers free professional and confidential short-term counseling and referral services to employees and their eligible dependents, as well as valuable information on a variety of topics including financial, legal, and wellness.
+[EAP Overview](https://www.calhr.ca.gov/employees/Pages/eap.aspx)
+[Types of Services offered](https://soceap.magellanascend.com/)
+[EAP Supervisor Handbook](https://www.calhr.ca.gov/Documents/eap-supervisor-handbook.pdf)
+[Virutal Training Series](https://soceap.magellanascend.com/Content/View/18174) 
+ - Pre-recorded sessions that are available and free to listen to ranging from a number of topics including, Overview of services offered for employees and supervisors, Conquering Workplace Stress, Successfully Navigating Challenging and Difficult Relationships, and Making the Transition from Individual Contributor to Leader
+
+## Number of sessions per year (July 1 - June 30)
+Type of Employee | Description
+------------ | -------------
+Exempt (exempt & CEA), managerial, supervisory| <ul><li>Seven sessions per problem type for employee. </li><li>Seven sessions per problem type for spouse or registered domestic partner. </li><li>Seven sessions per problem type total for dependent children, not including the employee and spouse or registered domestic partner.
+Civil service employees in BU1 |<ul><li>Three sessions total for employee.</li><li>Three sessions total for spouse or registered domestic partner and dependent children.
+
+# Group Legal Services Insurance Plan
+The Group Legal Services Insurance Plan is a voluntary, employee-paid plan that provides comprehensive legal coverage. It is designed to meet the most common personal legal needs of an individual or family. It connects employees with network attorneys and other legal resources to help you resolve life's legal issues.
+
+Open Enrollment for the Plan is held annually during the fall. If you are currently enrolled in the Plan you do not need to re-enroll, as coverage continues automatically. Plan can be cancelled at any time
+
+[Overview & types of coverage](https://www.calhr.ca.gov/employees/Pages/group-legal-services.aspx)<br>
+[Coverage and costs for Individual and Family Plans](https://www.araglegal.com/plans/find-a-plan/plan-picker/102020001?minimizeHeader=false&browsingCoverageEffectiveDate=1621832388805)
+
+# Group Long-Term Disability Insurance (LTD)
+LTD is a voluntary insurance plan that is available to eligible excluded (non-civil service) state employees only. This benefit replaces a portion of your income in the event you cannot work for six months or more due to a covered illness or injury.<br>
+[Overview](https://www.calhr.ca.gov/employees/Pages/long-term-disability-(LTD)-insurance.aspx)
+[Enroll](https://www.calhr.ca.gov/employees/Pages/long-term-disability-(LTD)-insurance.aspx)
+
+# Employee Wellness Program
+Promotes a work environment that encourages healthy lifestyle choices, decreases the risk of illness and disease and enhances employee effectiveness and well-being.
+
+[Employer offered Activities & Employee Discounts](https://www.calhr.ca.gov/employees/Pages/wellness.aspx)
+
+# Bargaining Units for Civil Service Staff
+
+Supervisors/Managers are not enrolled in a Union, but can choose to be in one, and pay union dues, in order to recieve certain benefits)
+ 
+Non-supervisors can opt out of being in union, but will still need to pay small percentage of dues as Unions are barganing with state for benefits that benefit all civil service employees
+
+[Bargaining Unit Benefits for Supervisors & Managers](https://www.acss.org/)
