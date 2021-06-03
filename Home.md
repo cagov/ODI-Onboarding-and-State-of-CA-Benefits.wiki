@@ -13,6 +13,7 @@ Welcome to the ODI Wiki page.  Here you can read about the State of California e
   - Group Legal Services Insurance Plan
   - Group Long-Term Disability Insurance (LTD)
   - Employee Wellness Program
+- Employee Pay Raises
 
 ## New Employees
 ### Onboarding
