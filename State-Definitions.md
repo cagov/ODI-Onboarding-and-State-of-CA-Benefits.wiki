@@ -7,3 +7,5 @@
 **Supervisory Employee** -  Employee who supervises person(s) or activities <br>
 
 **Confidential Employee** -  Any employee who is required to develop or present management positions with respect to employer-employee relations or whose duties normally require access to confidential information contributing significantly to the development of management positions <br>
+
+**Exempt Employee** - Governor appointed individual not subject to the same civil service laws and rules.
