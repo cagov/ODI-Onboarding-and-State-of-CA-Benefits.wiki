@@ -1,4 +1,4 @@
-pon hire, most employees may elect to enroll in either the Annual Leave Program or Vacation/Sick Leave Program. 
+Upon hire, most employees may elect to enroll in either the Annual Leave Program or Vacation/Sick Leave Program. 
 
 Employees in Bargaining Unit (BU) 1 can only switch to annual leave during open enrollments, which occurs each April.
 
