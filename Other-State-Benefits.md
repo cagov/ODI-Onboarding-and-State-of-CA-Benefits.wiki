@@ -35,11 +35,11 @@ In other words, over a 12-month period you may contribute a minimum of $20 per m
 If you earn more than $120,000 in prior tax year, you're considered a "highly compensated employee" under IRS rules and may be subject to a lower maximum contribution than listed above. This program can't determine your maximum contribution until all enrollment documents have been processed (typically February or March). CalHR will notify you if it was determined that you must reduct your contribution amount.
 
 # Employee Assistance Program
-Employer-paid program offers free professional and confidential short-term counseling and referral services to employees and their eligible dependents, as well as valuable information on a variety of topics including financial, legal, and wellness.
-[EAP Overview](https://www.calhr.ca.gov/employees/Pages/eap.aspx)
-[Types of Services offered](https://soceap.magellanascend.com/)
-[EAP Supervisor Handbook](https://www.calhr.ca.gov/Documents/eap-supervisor-handbook.pdf)
-[Virutal Training Series](https://soceap.magellanascend.com/Content/View/18174) 
+Employer-paid program offers free professional and confidential short-term counseling and referral services to employees and their eligible dependents, as well as valuable information on a variety of topics including financial, legal, and wellness.<br>
+[EAP Overview](https://www.calhr.ca.gov/employees/Pages/eap.aspx)<br>
+[Types of Services offered](https://soceap.magellanascend.com/)<br>
+[EAP Supervisor Handbook](https://www.calhr.ca.gov/Documents/eap-supervisor-handbook.pdf)<br>
+[Virutal Training Series](https://soceap.magellanascend.com/Content/View/18174)<br> 
  - Pre-recorded sessions that are available and free to listen to ranging from a number of topics including, Overview of services offered for employees and supervisors, Conquering Workplace Stress, Successfully Navigating Challenging and Difficult Relationships, and Making the Transition from Individual Contributor to Leader
 
 ## Number of sessions per year (July 1 - June 30)
