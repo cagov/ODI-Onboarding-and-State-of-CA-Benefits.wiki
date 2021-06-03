@@ -15,6 +15,8 @@ Welcome to the ODI Wiki page.  Here you can read about the State of California e
   - Employee Wellness Program
 - Employee Pay Raises
 
+### [State Definitions](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/State-Definitions)
 ## New Employees
 ### Onboarding
 - [HR Onboarding Forms](
+
