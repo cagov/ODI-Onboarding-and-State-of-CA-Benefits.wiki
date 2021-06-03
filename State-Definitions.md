@@ -2,7 +2,7 @@
 
 **Excluded Employee** - An excluded employee is excluded from being part of or represented by a collective bargaining unit. Excluded employees include all managerial, supervisory, and confidential employees<br>
 
-**Managerial Employee** -  Employee that (1) administers an agency or department, (2)formulates agency or departmental policies and programs; and(3) administers agency or departmental policies and programs.<br>
+**Managerial Employee** -  Employee that (1) administers an agency or department, (2) formulates agency or departmental policies and programs; and (3) administers agency or departmental policies and programs.<br>
 
 **Supervisory Employee** -  Employee who supervises person(s) or activities <br>
 
