@@ -43,7 +43,7 @@ If you receive services from a dentist who is not a PPO contracted provider or a
 # Vision Insurance
 Enrollment into the state's Basic Vision Plan is automatic. The state is responsible for paying the monthly premium ($8.27) to VSP for the Basic Plan. Employees and their eligible dependents are required to pay a $10 deductible for an eye examination and a $25 deductible for materials (frame and/or lenses) if needed.<br>
 
-Set up and view your basic vision insurance by visiting the [VSP website](stateofcaemployee.vspforme.com)
+Set up and view your basic vision insurance by visiting the [VSP website](https://stateofcaemployee.vspforme.com/)
 
 
 [Vision Premiums](https://www.calhr.ca.gov/benefits/Pages/vision-premiums.aspx)
