@@ -35,7 +35,17 @@ In other words, over a 12-month period you may contribute a minimum of $20 per m
 If you earn more than $120,000 in prior tax year, you're considered a "highly compensated employee" under IRS rules and may be subject to a lower maximum contribution than listed above. This program can't determine your maximum contribution until all enrollment documents have been processed (typically February or March). CalHR will notify you if it was determined that you must reduct your contribution amount.
 
 # Employee Assistance Program
-Employer-paid program offers free professional and confidential short-term counseling and referral services to employees and their eligible dependents, as well as valuable information on a variety of topics including financial, legal, and wellness.<br>
+This program is provided by the State of California as part of the state’s commitment to promoting employee health and well-being. It is offered at no charge to employees and their eligible dependents. It provides a valuable resource for support and information during difficult times, as well as consultation on day-to-day concerns. EAP is an assessment, short-term counseling, and referral service designed to provide you and your family with assistance in managing everyday concerns.
+
+Need help? Call toll-free, 24 hours a day seven days a week.
+
+**EAP Contact Information<br>**
+Magellan Healthcare<br>
+Phone: 866-EAP-4SOC (866-327-4762)<br>
+TTY callers: 800-424-6117<br>
+
+[Website](www.eap.calhr.ca.gov)<br>
+
 [EAP Overview](https://www.calhr.ca.gov/employees/Pages/eap.aspx)<br>
 [Types of Services offered](https://soceap.magellanascend.com/)<br>
 [EAP Supervisor Handbook](https://www.calhr.ca.gov/Documents/eap-supervisor-handbook.pdf)<br>
