@@ -27,3 +27,21 @@ Some of these forms are for certain individuals to complete. View the [State Def
 | [State-Appointee Election (optional)](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/blob/main/State-appointee%20Election%20-%20Optional%20CalPERS%20Membership.pdf) | For Exempt employees only. Exempt employees are automatically enrolled into CalPeRS, however they must return this form in order to stay enrolled or elect out of this program. Employees who opt out of this program are not eligible to receive health insurance benefits or a pension upon retirement. |
 | [Savings Plus (optional)](https://www.savingsplusnow.com/iApp/tcm/savingsplusnow/enroll/index.jsp) | State benefit that allows you to contribute to both a 401(k) and 457b plan to enhance your retirement savings. These elections are deducted from your payroll contributions. The program allows you to contribute on both a pre-tax basis which reduces your current taxable income or on an after-tax (Roth) basis in which case you receive payments tax fee, as long as you meet certain requirements. More info can be found in the [State Retirement](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Retirement) section of the wiki. |
 | [Self-Identify Disabilities (optional)](https://eservices.calhr.ca.gov/survey)  | The California Department of Human Resources requires departments to provide employees the opportunity to self identify any disabilities. The survey is confidential and your response is voluntary, but it is encouraged that you complete it so that the State has complete and accurate information on the representation of employees with disabilities. |
+
+*If you are already a state employee you do not need to complete all HR onboarding documentation.<br>
+
+If you a current state employee joining ODI and 
+1. are staying in the same class (i.e. rank and file to rank and file or supervisory to supervisory), then you only need to complete the following forms:
+- Employee Action Request (EAR)
+- Emergency Information
+- Designation of Person(s) Authorized to receive warrants (optional - only if want to make a change)
+- State-Appointee Election (only if hired as exempt employee)<br>
+2. are not staying in the same class (i.e. moving from rank and file to supervisory or supervisory to managerial), then you only need to complete the following forms:
+- Employee Action Request (EAR)
+- Emergency Information
+- Annual/Vacation/Sick Leave Election
+- CoBen (optional)
+- Long Term Disability Insurance (optional)
+- Designation of Person(s) Authorized to receive warrants (optional - only if want to make a change)
+- State-Appointee Election (only if hired as exempt employee)<br>
+
