@@ -1,6 +1,6 @@
 ### Table of Contents
 * [CoBen Cash Option - Excluded employees](#coBen-cash-option---excluded-employees-only)
-* [Cash Option Non-CoBen - Civil Service](#cash-option-non-coBen-(flexelect)-civil-service-bu-1)
+* [Cash Option Non-CoBen - Civil Service](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Other-Medical-Insurance-Options#cash-option-non-coben-flexelect---civil-service-bu-1)
 
 # Medical Insurance Cash Options
 Employees may receive cash in lieu of state-sponsored medical insurance if they have other qualifying medical coverage through a spouse, domestic partner, parent or other source. These options provides a benefit allowance, rather than specific contribution amounts for health and dental benefits. 
