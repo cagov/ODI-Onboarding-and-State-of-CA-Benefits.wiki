@@ -1,3 +1,8 @@
+### Table of Contents
+* [HMO Plans](#hmo-options)
+* [PPO Plans](#ppo-options)
+* [EPO Plans](#epo-options)
+
 # Health Insurance
 
 ### [2021 Health insurance Plans Overview](https://www.calpers.ca.gov/docs/forms-publications/2021-health-benefit-summary.pdf)<br>		
