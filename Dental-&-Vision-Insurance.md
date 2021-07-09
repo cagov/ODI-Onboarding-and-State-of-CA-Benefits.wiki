@@ -6,7 +6,7 @@
 ## Pre-Paid Dental Plans
 The state pays 100% of the monthly premium for the prepaid plans, so there is no monthly premium cost share deducted from your pay. There are no claim forms, deductibles, or maximum allowable benefits.<br>
 
-Prepaid plans provide dental services through pre-selected participating dentists throughout California. When you enroll in one of these plans, you select a dentist from the list of dentists who participate in the plan you have chosen. You may change dentists either upon your request or if your dentist leaves the plan, to another dentist who participates in your plan. You may change dental plans if you move and your plan has no participating dentists within 50 miles of your new residence.<br>
+Prepaid plans provide dental services through pre-selected participating dentists throughout California. When you enroll in one of these plans, you select a dentist from the list of dentists who participate in the plan you have chosen. You may change dentists to another dentist who participates in your plan upon your request, or if your dentist leaves the plan. You may change dental plans if you move and your plan has no participating dentists within 50 miles of your new residence.<br>
 
 A prepaid dental plan pays its participating dentists a contracted monthly fee for each person enrolled in the plan served by that dentist. In return, the dentist provides all basic, preventive, and diagnostic services (e.g., cleanings, checkups, x-rays, fillings, oral surgery, and treatment of tooth pulp and gums).<br> 
 
