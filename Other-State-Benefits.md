@@ -5,7 +5,7 @@ Table of Contents
   * [Dependent Care](#dependent-care)
 * [Employee Assistance Program](#employee-assistance-program)
 * [Group Legal Services Insurance Plan](#group-legal-services-insurance-plan)
-* [Group Long-Term Disability Insurance (LTD)](
+* [Group Long-Term Disability Insurance](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Other-State-Benefits#group-long-term-disability-insurance-ltd)
 * [Employee Wellness Program](#employee-wellness-program)
 * [Civil Service Bargaining Units](#bargaining-units-for-civil-service-staff)
 
