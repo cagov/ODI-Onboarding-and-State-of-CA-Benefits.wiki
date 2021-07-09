@@ -1,7 +1,7 @@
 # CalPERS Pension
 New State employees are automatically enrolled into the Miscellaneous Tier 1 plan, where the employee contribution is approximately 8% and the state's employer contribution is approximately 30%.
 
-At Retirement: when an employee retires they will approx. receive 2% of the salary they earned at time of separation from organization. 
+At Retirement: when an employee retires they will receive approximately 2% of the salary they earned at time of separation from the organization. 
 
 **Example:** Jane is hired by the state at an annual salary of $100,000.<br>
 Employee Contribution: an employee contributes approx. 8% of their salary to their pension. Therefore Jane is contributing approx. $8,000 annually to her pension<br>
@@ -17,7 +17,7 @@ Civil Service employees contribution rate depends on what Bargaining Unit they a
 Exempt employees must complete the [State-Appointee Election](https://github.com/cagov/odi-talent-and-operations/blob/main/State-appointee%20Election%20-%20Optional%20CalPERS%20Membership.pdf) form in order to contribute to and receive a state pension. Once form submitted to CalPERS, membership will not become effective until first day of following month.
 
 # 401(K) & 457(b)
-In addition to employee pensions, the state also offers enrollment to [Savings Plus](https://www.savingsplusnow.com/iApp/tcm/savingsplusnow/about/index.jsp) is the voluntary retirement program used by the State. There are no Employer Contributions and there is a monthly administrative fee of $1.50 You can learn more about these two programs here: 
+In addition to employee pensions, the state also offers enrollment to [Savings Plus](https://www.savingsplusnow.com/iApp/tcm/savingsplusnow/about/index.jsp), the voluntary retirement program used by the State. There are no Employer Contributions and there is a monthly administrative fee of $1.50. You can learn more about these two programs here: 
 - [457(b) Plan - Traditional and Roth options](https://www.savingsplusnow.com/iApp/tcm/savingsplusnow/learning/library/Whatisa457bPlan.jsp)
 - [401(k) Plan - Traditional and Roth options](https://www.savingsplusnow.com/iApp/tcm/savingsplusnow/learning/library/Whatisa401kPlan.jsp)
 - [Savings Plus 401(k) and 457(b) comparison chart](https://nationwidefinancial.com/media/pdf/NRM-13505CA-CA.pdf?_ga=2.3501749.4428608.1614285009-635621384.1614285009)
