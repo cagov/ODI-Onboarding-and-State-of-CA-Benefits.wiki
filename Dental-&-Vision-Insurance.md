@@ -1,3 +1,11 @@
+### Table of Contents
+* [Dental Insurance](#dental-insurance)
+  * [Pre-Paid Dental Plans](#pre-paid-dental-plans)
+  * [Indemnity Dental Plans](#indemnity-dental-plans)
+  * [Preferred Provider Option Dental Plan](#preferred-provider-option-dental-plan)
+* [Vision Insurance](#vision-insurance)
+
+
 # Dental Insurance
 
 [FY21 Dental Handbook](https://www.calhr.ca.gov/benefits/Documents/dental-handbook-2021.pdf)<br>
