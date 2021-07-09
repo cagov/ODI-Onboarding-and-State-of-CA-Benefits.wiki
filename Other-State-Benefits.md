@@ -28,8 +28,8 @@ A dependent care account is for paying daycare expenses. This account does not c
 #### Annual Limits on Dependent Care Deductions
 If you enroll in a dependent care reimbursement account, your contributions to it must be:
 
-At least $20 per month, and
-No more than $5,000 per year per household ($2,500 for a married individual filing a separate tax return).
+At least $20 per month and no more than $5,000 per year per household ($2,500 for a married individual filing a separate tax return).
+
 In other words, over a 12-month period you may contribute a minimum of $20 per month up to a maximum of $416.66 per month (or $208.33 if you're married and filing a separate tax return). If you enroll mid-year, you may contribute more than $416.66 per month (up to the applicable annual household limit).
 
 If you earn more than $120,000 in prior tax year, you're considered a "highly compensated employee" under IRS rules and may be subject to a lower maximum contribution than listed above. This program can't determine your maximum contribution until all enrollment documents have been processed (typically February or March). CalHR will notify you if it was determined that you must reduct your contribution amount.
@@ -50,7 +50,7 @@ TTY callers: 800-424-6117<br>
 [Types of Services offered](https://soceap.magellanascend.com/)<br>
 [EAP Supervisor Handbook](https://www.calhr.ca.gov/Documents/eap-supervisor-handbook.pdf)<br>
 [Virutal Training Series](https://soceap.magellanascend.com/Content/View/18174)<br> 
- - Pre-recorded sessions that are available and free to listen to ranging from a number of topics including, Overview of services offered for employees and supervisors, Conquering Workplace Stress, Successfully Navigating Challenging and Difficult Relationships, and Making the Transition from Individual Contributor to Leader
+ - There are a range of topics of pre-recorded sessions available to listen to for free, including: Overview of services offered for employees and supervisors, Conquering Workplace Stress, Successfully Navigating Challenging and Difficult Relationships, and Making the Transition from Individual Contributor to Leader
 
 ## Number of sessions per year (July 1 - June 30)
 Type of Employee | Description
@@ -78,8 +78,8 @@ Promotes a work environment that encourages healthy lifestyle choices, decreases
 
 # Bargaining Units for Civil Service Staff
 
-Supervisors/Managers are not enrolled in a Union, but can choose to be in one, and pay union dues, in order to recieve certain benefits)
+Supervisors/Managers are not enrolled in a Union, but can choose to be in one, and pay union dues, in order to receive certain benefits.
  
-Non-supervisors can opt out of being in union, but will still need to pay small percentage of dues as Unions are barganing with state for benefits that benefit all civil service employees
+Non-supervisors can opt out of being in union, but will still need to pay small percentage of dues as Unions are bargaining with state for benefits that benefit all civil service employees.
 
 [Bargaining Unit Benefits for Supervisors & Managers](https://www.acss.org/)
