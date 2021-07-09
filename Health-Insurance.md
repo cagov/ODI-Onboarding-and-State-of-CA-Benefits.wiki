@@ -1,9 +1,9 @@
 # Health Insurance
 
 ### [2021 Health insurance Plans Overview](https://www.calpers.ca.gov/docs/forms-publications/2021-health-benefit-summary.pdf)<br>		
-* See which plans are available in your area enter your [zip code here](https://www.calpers.ca.gov/page/active-members/health-benefits/plans-and-rates/zip-search)<br>
+* See which plans are available in your area. Enter your [zip code here](https://www.calpers.ca.gov/page/active-members/health-benefits/plans-and-rates/zip-search)<br>
 * View & compare contribution amounts with the [Benefits Calculator](https://eservices.calhr.ca.gov/BenefitsCalculatorExternal/)
-  * If you were hired in of the following select "Excluded":
+  * If you were hired in of the following, select "Excluded":
      * Exempt
      * CEA 
      * Supervisor
