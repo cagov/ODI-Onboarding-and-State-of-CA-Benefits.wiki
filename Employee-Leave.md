@@ -1,3 +1,9 @@
+### Table of Contents
+* [Vacation Leave](#vacation-leave)
+* [Sick Leave](#sick-leave)
+* [Annual Leave](#annual-leave)
+* [Additional Leave](#additional-leave-days)
+
 Upon hire, most employees may elect to enroll in either the Annual Leave Program or Vacation/Sick Leave Program. 
 
 Employees in Bargaining Unit (BU) 1 can only switch to annual leave during open enrollments, which occurs each April.
