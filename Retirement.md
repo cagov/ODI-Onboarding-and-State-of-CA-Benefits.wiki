@@ -22,6 +22,7 @@ Civil Service employees contribution rate depends on what Bargaining Unit they a
 Exempt employees must complete the [State-Appointee Election](https://github.com/cagov/odi-talent-and-operations/blob/main/State-appointee%20Election%20-%20Optional%20CalPERS%20Membership.pdf) form in order to contribute to and receive a state pension. Once form submitted to CalPERS, membership will not become effective until first day of following month.
 
 # 401(K) & 457(b)
+## Full-time employees
 In addition to employee pensions, the state also offers enrollment to [Savings Plus](https://www.savingsplusnow.com/iApp/tcm/savingsplusnow/about/index.jsp), the voluntary retirement program used by the State. There are no Employer Contributions and there is a monthly administrative fee of $1.50. You can learn more about these two programs here: 
 - [457(b) Plan - Traditional and Roth options](https://www.savingsplusnow.com/iApp/tcm/savingsplusnow/learning/library/Whatisa457bPlan.jsp)
 - [401(k) Plan - Traditional and Roth options](https://www.savingsplusnow.com/iApp/tcm/savingsplusnow/learning/library/Whatisa401kPlan.jsp)
@@ -31,3 +32,10 @@ In addition to employee pensions, the state also offers enrollment to [Savings P
 - If you plan to retire before age 55 and begin withdrawals immediately, you should know that early withdrawal penalties apply to the 401(k), but not the 457(b) Plan.
 - You can withdraw funds from a 401(k) for a home purchase or college tuition, but not from a 457(b) account.
 - The 457(b) plan contains a "catch up" provision that allows you to contribute a higher amount to make up for the years that you were eligible to contribute but did not contribute the maximum, as long as you remain a State employee during the time you contribute at the higher amount.
+
+## Part-time, Student Assistants, Temporary employees
+Employees hired to work part-time or temporarily are automatically enrolled in the state's [Part-time, Seasonal and Temporary (PST) Employees Retirement Program](https://nationwidefinancial.com/media/pdf/NRM-13508CA-CA.pdf?_ga=2.136279857.1212209271.1627942234-377252287.1589236268). PST is mandatory retirement plan where employees contribute 7.5% of each paycheck. 
+
+When an employee separates from the state they can close their account and withdraw the full amount (90 days after the last transaction posts into the account). 
+
+If an employee stays in state service and converts to a full-time employee, 100% of their PST will automatically transfer to the states 457(b) account under [Savings Plus](savingsplusnow.com).
