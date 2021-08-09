@@ -63,12 +63,6 @@ TTY callers: 800-424-6117<br>
 [Virutal Training Series](https://soceap.magellanascend.com/Content/View/18174)<br> 
  - There are a range of topics of pre-recorded sessions available to listen to for free, including: Overview of services offered for employees and supervisors, Conquering Workplace Stress, Successfully Navigating Challenging and Difficult Relationships, and Making the Transition from Individual Contributor to Leader
 
-## Number of sessions per year (July 1 - June 30)
-Type of Employee | Description
------------- | -------------
-Exempt (exempt & CEA), managerial, supervisory| <ul><li>Seven sessions per problem type for employee. </li><li>Seven sessions per problem type for spouse or registered domestic partner. </li><li>Seven sessions per problem type total for dependent children, not including the employee and spouse or registered domestic partner.
-Civil service employees in BU1 |<ul><li>Three sessions total for employee.</li><li>Three sessions total for spouse or registered domestic partner and dependent children.
-
 # Group Legal Services Insurance Plan
 The Group Legal Services Insurance Plan is a voluntary, employee-paid plan that provides comprehensive legal coverage. It is designed to meet the most common personal legal needs of an individual or family. It connects employees with network attorneys and other legal resources to help you resolve life's legal issues.
 
