@@ -18,7 +18,7 @@ On the first day of the monthly pay period following the completion of six month
 ### Accumulation Limit/Rollover
 Employees cannot carry over more than 80 days/640 hours into the next FY
 
-Accrual for Civil Service Employees | Accrual for Exempt & CEA Employees
+Accrual for Civil Service Employees (in a BU) | Accrual for Exempt & Excluded Employees
 ------------ | -------------
 1 month to 3 years of service: 7 hours/month  | 1 month to 3 years of service: 7 hours/month
 37 months to 10 years of service: 10 hours/month  | 37 months to 10 years of service: 11 hours/month
