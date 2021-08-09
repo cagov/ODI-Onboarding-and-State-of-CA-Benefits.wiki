@@ -72,7 +72,7 @@ Open Enrollment for the Plan is held annually during the fall. If you are curren
 [Coverage and costs for Individual and Family Plans](https://www.araglegal.com/plans/find-a-plan/plan-picker/102020001?minimizeHeader=false&browsingCoverageEffectiveDate=1621832388805)
 
 # Group Long-Term Disability Insurance (LTD)
-LTD is a voluntary insurance plan that is available to eligible excluded (non-civil service) state employees only. This benefit replaces a portion of your income in the event you cannot work for six months or more due to a covered illness or injury.<br>
+LTD is a voluntary insurance plan that is available to eligible excluded state employees only. This benefit replaces a portion of your income in the event you cannot work for six months or more due to a covered illness or injury.<br>
 [Overview](https://www.calhr.ca.gov/employees/Pages/long-term-disability-(LTD)-insurance.aspx)
 [Enroll](https://www.calhr.ca.gov/employees/Pages/long-term-disability-(LTD)-insurance.aspx)
 
