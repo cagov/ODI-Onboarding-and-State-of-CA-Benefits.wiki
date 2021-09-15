@@ -5,7 +5,7 @@
   * [Preferred Provider Option Dental Plan](#preferred-provider-option-dental-plan)
 * [Vision Insurance](#vision-insurance)
 
-Dental and Vision Insurance becomes effective the 1st day of the following month. (Example: If you are hired on October 1st, then your health insurance becomes effective November 1st)
+Dental and Vision Insurance become effective the 1st day of the following month. (Example: If you are hired on October 1st, then your insurance becomes effective November 1st)
 
 # Dental Insurance
 
