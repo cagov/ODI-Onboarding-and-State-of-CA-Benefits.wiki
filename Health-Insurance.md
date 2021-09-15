@@ -4,6 +4,7 @@
 * [EPO Plans](#epo-options)
 
 # Health Insurance
+* Health Insurance becomes effective the 1st day of the following month. (Example: If you are hired on October 1st, then your health insurance becomes effective November 1st)
 
 ### [2021 Health insurance Plans Overview](https://www.calpers.ca.gov/docs/forms-publications/2021-health-benefit-summary.pdf)<br>		
 * See which plans are available in your area. Enter your [zip code here](https://www.calpers.ca.gov/page/active-members/health-benefits/plans-and-rates/zip-search)<br>
