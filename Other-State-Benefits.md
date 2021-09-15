@@ -14,7 +14,11 @@ Table of Contents
 ## FlexElect Program
 The FlexElect program for state employees lets you set aside part of your monthly wages in a "Reimbursement Account" to pay for certain expenses. FlexElect offers two types of reimbursement accounts: a "Medical Account" and a "Dependent Care Account."
 
-[What is FlexElect](https://www.calhr.ca.gov/Documents/flexelect-flyer.pdf#search=medical%20account)
+[One-pager - What is FlexElect](https://www.calhr.ca.gov/Documents/flexelect-flyer.pdf#search=medical%20account)
+
+[FlexElect Program Overview](https://www.calhr.ca.gov/employees/Pages/reimbursement-accounts.aspx)
+
+[Flex Elect Reimbursement Claim Form](https://www.calhr.ca.gov/Documents/calhr-351.pdf) 
 
 Things to note when enrolling in a reimbursement Account
 - Estimate expenses conservatively. It's better to underestimate costs than overestimate. If you overestimate how much you expect to spend on eligible expenses, you'll end up with more money in your account than you can claim for reimbursement. Leftover funds cannot be carried over to the following year.
