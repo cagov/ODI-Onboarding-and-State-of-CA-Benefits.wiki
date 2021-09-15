@@ -35,6 +35,7 @@ Once the plan year starts (January 1st), you cannot change your monthly deductio
 
 ### Dependent Care
 A dependent care account is for paying daycare expenses. This account does not cover medical expenses for your dependents. The money you contribute to a dependent care account is not taxable, which means you'll pay less taxes than you would if this money is counted as taxable income.
+
 [Overview & Eligible Dependent Care Expenses](https://www.calhr.ca.gov/employees/Pages/reimbursement-accounts-dependent-care.aspx)
 
 #### Annual Limits on Dependent Care Deductions
