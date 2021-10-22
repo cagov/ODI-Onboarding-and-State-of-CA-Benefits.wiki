@@ -6,6 +6,7 @@ Table of Contents
 * [Employee Assistance Program](#employee-assistance-program)
 * [Group Legal Services Insurance Plan](#group-legal-services-insurance-plan)
 * [Group Long-Term Disability Insurance](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Other-State-Benefits#group-long-term-disability-insurance-ltd)
+* [Basic Group Term Life Insurance - Excluded Employees only](#basic-group-term-life-insurance)
 * [Employee Wellness Program](#employee-wellness-program)
 * [Civil Service Bargaining Units](#bargaining-units-for-civil-service-staff)
 
@@ -86,6 +87,13 @@ LTD is a voluntary insurance plan that is available to eligible excluded state e
 Promotes a work environment that encourages healthy lifestyle choices, decreases the risk of illness and disease and enhances employee effectiveness and well-being.
 
 [Employer offered Activities & Employee Discounts](https://www.calhr.ca.gov/employees/Pages/wellness.aspx)
+
+# Basic Group Term Life Insurance
+Excluded employees (not part of a bargaining unit) are automatically enrolled in the basic life insurance coverage offered by the state. This is an employer paid benefit where employees designated supervisory and confidential have $25,000 of basic insurance coverage and employees designated exempt and managerial have $50,000 coverage.
+
+For a small monthly fee, excluded employees can also enroll in Supplemental life Insurance where they can elect coverage amounts in $10,000 increments up to eight (8) times their basic annual earnings, not to exceed $750,000.<br>
+[About Supplemental life Insurance]<br>
+[Enrolling in Supplemental Life insurance](https://www.metlife.com/soc/forms/)
 
 # Bargaining Units for Civil Service Staff
 
