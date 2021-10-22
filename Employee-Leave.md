@@ -1,4 +1,4 @@
-### Table of Contents
+Table of Contents
 * [Vacation Leave](#vacation-leave)
 * [Sick Leave](#sick-leave)
 * [Annual Leave](#annual-leave)
