@@ -1,4 +1,4 @@
-### Table of Contents
+Table of Contents
 * [Dental Insurance](#dental-insurance)
   * [Pre-Paid Dental Plans](#pre-paid-dental-plans)
   * [Indemnity Dental Plans](#indemnity-dental-plans)
