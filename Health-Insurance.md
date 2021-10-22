@@ -1,4 +1,4 @@
-### Table of Contents
+Table of Contents
 * [HMO Plans](#hmo-options)
 * [PPO Plans](#ppo-options)
 * [EPO Plans](#epo-options)
