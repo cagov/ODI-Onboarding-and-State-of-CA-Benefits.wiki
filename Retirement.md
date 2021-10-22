@@ -1,6 +1,7 @@
 ### Table of Contents
 * [Pension](#calpers-pension)
 * [401(K) & 457(b)](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Retirement/_edit#401k--457b)
+* [Medical Benefits after Retirement](#medical-benefits-after-retirement)
 
 
 # CalPERS Pension
@@ -39,3 +40,8 @@ Employees hired to work part-time or temporarily are automatically enrolled in t
 When an employee separates from the state they can close their account and withdraw the full amount (90 days after the last transaction posts into the account). 
 
 If an employee stays in state service and converts to a full-time employee, 100% of their PST will automatically transfer to the states 457(b) account under [Savings Plus](savingsplusnow.com).
+
+# Medical Benefits after Retirement
+Employees who have worked for the state for at least X years and retire, are eligible to participate in the state's Dental, Vision, and Health Insurance plans upon retirement retire. 
+
+[State Retiree Benefits](https://calhr.benefitsprograms.info/state-retiree/)
