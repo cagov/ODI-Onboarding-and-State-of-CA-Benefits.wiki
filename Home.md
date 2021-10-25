@@ -5,7 +5,7 @@ Welcome to the ODI Wiki page.  Here you can read about the State of California e
 - [Dental & Vision Insurance](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Dental-&-Vision-Insurance)
 - [Other medical insurance options](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Other-Medical-Insurance-Options)
   - CoBen & NonCoBen cash options
-- [Retirement - Pension & 401(k)](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Retirement)
+- [Retirement - Pension, 401(k), medical insurance after retirement](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Retirement)
 - [Employee Leave - Annual, Vacation, Sick](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Employee-Leave)
 - [Other State Benefits](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Other-State-Benefits)
   - Reimbursement accounts (medical and dependent care)
