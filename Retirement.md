@@ -42,6 +42,8 @@ When an employee separates from the state they can close their account and withd
 If an employee stays in state service and converts to a full-time employee, 100% of their PST will automatically transfer to the states 457(b) account under [Savings Plus](savingsplusnow.com).
 
 # Medical Benefits after Retirement
-Employees who have worked for the state for at least X years and retire, are eligible to participate in the state's Dental, Vision, and Health Insurance plans upon retirement retire. 
+Employees who retire and have worked for the state for at least 10 years are eligible to participate in the state's Dental, Vision, and Health Insurance plans upon retirement. Retirees pay 50% of the cost of their health insurance when they retire at 10 years of service. Each year after that, the percentage they pay goes down 5% until they reach 20 years, where health insurance is at no cost to the retiree. For example: 
+  * 11 years of service: retirees pay 45% of coverage; state pays 55% of coverage
+  * 12 years of service: retirees pay 40% of coverage, state pays 60% of coverage 
 
 [State Retiree Benefits](https://calhr.benefitsprograms.info/state-retiree/)
