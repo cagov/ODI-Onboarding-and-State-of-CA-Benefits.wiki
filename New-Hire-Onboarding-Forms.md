@@ -4,6 +4,8 @@ Please complete these forms, prior to your first day, and email to your Talent p
 
 Some of these forms are for certain individuals to complete. View the [State Definitions](https://github.com/cagov/odi-talent-and-operations/wiki/State-Definitions) page to read about Exempt, Excluded and Bargaining Unit employees
 
+[Current State employees onboarding to ODI](#current-state-employees-onboarding-to-ODI)
+
 | Form | Description | 
 | :--- |  :---       |   
 | [I-9](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/blob/main/I-9-.pdf)   | This document is to verify your eligibility to work for the U.S. <br />**Include a photocopy verifying your identification (social security & Driver's License or Passport)**. | 
@@ -30,7 +32,8 @@ Some of these forms are for certain individuals to complete. View the [State Def
 | [Savings Plus (optional)](https://www.savingsplusnow.com/iApp/tcm/savingsplusnow/enroll/index.jsp) | State benefit that allows you to contribute to both a 401(k) and 457b plan to enhance your retirement savings. These elections are deducted from your payroll contributions. The program allows you to contribute on both a pre-tax basis which reduces your current taxable income or on an after-tax (Roth) basis in which case you receive payments tax fee, as long as you meet certain requirements. More info can be found in the [State Retirement](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Retirement) section of the wiki. |
 | [Self-Identify Disabilities (optional)](https://eservices.calhr.ca.gov/survey)  | The California Department of Human Resources requires departments to provide employees the opportunity to self identify any disabilities. The survey is confidential and your response is voluntary, but it is encouraged that you complete it so that the State has complete and accurate information on the representation of employees with disabilities. |
 
-*If you are already a state employee or joining ODI as a student assistant you do not need to complete all HR onboarding documentation.<br>
+### Current State Employees Onboarding to ODI
+If you are already a state employee or joining ODI as a student assistant you do not need to complete all HR onboarding documentation.
 
 If you a current state employee joining ODI and 
 1. are staying in the same class (i.e. rank and file to rank and file or supervisory to supervisory), then you only need to complete the following forms:
