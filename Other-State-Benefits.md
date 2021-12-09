@@ -4,6 +4,7 @@ Table of Contents
   * [Medical Account](#medical-account)
   * [Dependent Care](#dependent-care)
 * [Employee Assistance Program](#employee-assistance-program)
+* [Healthier U - Wellness Program](#healthier-u-wellness-program)
 * [Group Legal Services Insurance Plan](#group-legal-services-insurance-plan)
 * [Group Long-Term Disability Insurance](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Other-State-Benefits#group-long-term-disability-insurance-ltd)
 * [Basic Group Term Life Insurance - Excluded Employees only](#basic-group-term-life-insurance)
@@ -67,6 +68,9 @@ TTY callers: 800-424-6117<br>
 [EAP Supervisor Handbook](https://www.calhr.ca.gov/Documents/eap-supervisor-handbook.pdf)<br>
 [Virutal Training Series](https://soceap.magellanascend.com/Content/View/18174)<br> 
  - There are a range of topics of pre-recorded sessions available to listen to for free, including: Overview of services offered for employees and supervisors, Conquering Workplace Stress, Successfully Navigating Challenging and Difficult Relationships, and Making the Transition from Individual Contributor to Leader
+
+# Healthier U - Wellness Program
+CalHR has a number of resources available to help employees live a healthy lifestyle. They provide videos, articles, guidance and resources on mental health, healthy eating, exercising and much more. Sign up to the [Healthier U website](https://www.calhrwellness.com/en/home/) to gain access to these resources.
 
 # Group Legal Services Insurance Plan
 The Group Legal Services Insurance Plan is a voluntary, employee-paid plan that provides comprehensive legal coverage. It is designed to meet the most common personal legal needs of an individual or family. It connects employees with network attorneys and other legal resources to help you resolve life's legal issues.
