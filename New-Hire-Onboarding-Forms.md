@@ -1,6 +1,6 @@
 Once hired by the State of CA, the following forms must be completed and sent to CalHR. 
 
-Please complete these forms, prior to your first day, and email to your Talent point of contact. Make sure to password protect each document before emailing them and call your Talent PoC to inform them of the password (do not send a separate email with the password).
+Please complete these forms, prior to your first day, and have ready to submit to our ODI's HR Specialist. Make sure to password protect each document before emailing them and call to inform them of the password (do not send a separate email with the password).
 
 Some of these forms are for certain individuals to complete. View the [State Definitions](https://github.com/cagov/odi-talent-and-operations/wiki/State-Definitions) page to read about Exempt, Excluded and Bargaining Unit employees
 
