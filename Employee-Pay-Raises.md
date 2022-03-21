@@ -2,7 +2,6 @@
 
 Civil Service employees are entitled to a 5% pay increase every year on their one year anniversary. The increase is automatic, unless an employee has performance issues. 
 
-CEA employees receive the 5% increase as well, until they reach the max for their [pay range](https://www.calhr.ca.gov/Pages/cea-salaries.aspx). 
 
 ## General Salary Increase (GEN)
 
