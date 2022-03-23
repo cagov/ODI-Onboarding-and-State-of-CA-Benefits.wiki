@@ -2,6 +2,9 @@
 
 Civil Service employees are entitled to a 5% pay increase every year on their one year anniversary. The increase is automatic, unless an employee has performance issues. 
 
+If an employee is at the top of their pay range, they will not receive an MSA. For example:
+- The Information Technology Specialist II pay range is $7,700 - $10,318. If you are hired at, or currently make, the max rate ($10,318) then you will not receive an MSA.
+
 
 ## General Salary Increase (GEN)
 
