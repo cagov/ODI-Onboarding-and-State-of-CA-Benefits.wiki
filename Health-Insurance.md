@@ -15,7 +15,10 @@ Health Insurance becomes effective the 1st day of the following month. (Example:
      * Supervisor
      * Manager 
      * Information Technology Specialist III
-  * Civil Service employees who do not meet the criteria above will be in Bargaining Unit (BU) 1	
+     * Information Officer II
+  * ODI employees who do not fall in one of the categories above will be in Bargaining Unit (BU) 1
+
+_civil service classification listed under  "excluded" are specific to the roles we have at ODI, there may be other civil service classifications that fall under "excluded"_.	
 
 ### Health Insurance Plans
 California offers three types of Health Insurance Plans: HMOs, PPOs & EPOs<br>
