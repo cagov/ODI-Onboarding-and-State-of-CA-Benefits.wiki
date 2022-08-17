@@ -4,17 +4,18 @@ Table of Contents
 * [EPO Plans](#epo-options)
 
 # Health Insurance
-Health Insurance becomes effective the 1st day of the following month. (Example: If you are hired on October 1st, then your health insurance becomes effective November 1st)
+Health Insurance becomes effective the 1st day of the following month. (Example: If you are hired on October 5th, then your health insurance becomes effective November 1st)
 
 ### [2022 Health insurance Plans Overview](https://www.calpers.ca.gov/docs/forms-publications/2022-health-benefit-summary.pdf)<br>		
 * See which plans are available in your area. Enter your [zip code here](https://www.calpers.ca.gov/page/active-members/health-benefits/plans-and-rates/zip-search)<br>
 * View & compare contribution amounts with the [Benefits Calculator](https://eservices.calhr.ca.gov/BenefitsCalculatorExternal/)
-  * If you were hired in of the following, select "Excluded":
+  * If you were hired as any of the following, select "Excluded":
      * Exempt
      * CEA 
      * Supervisor
      * Manager 
-  * Civil Service employees not in a supervisory or management role will be in Bargaining Unit (BU) 1	
+     * Information Technology Specialist III
+  * Civil Service employees who do not meet the criteria above will be in Bargaining Unit (BU) 1	
 
 ### Health Insurance Plans
 California offers three types of Health Insurance Plans: HMOs, PPOs & EPOs<br>
@@ -25,7 +26,7 @@ California offers three types of Health Insurance Plans: HMOs, PPOs & EPOs<br>
 ### HMO Options
 | HMO | Find Doctors | Summary of Benefits |
 | :---         |     :---      |          :--- |
-| [Anthem Blue Cross Traditional](https://www.anthem.com/docs/inline/tradHMO-2021eoc.pdf) | [Traditional HMO (Blue Cross HMO Care - Large Group)](https://www.anthem.com/ca/calpers/find-care/)  | [BC Traditional Summary of Benefits](https://www.anthem.com/docs/public/inline/tradHMO-2022sob.pdf)   |
+| [Anthem Blue Cross (Basic)](https://www.anthem.com/docs/inline/tradHMO-2021eoc.pdf) | [Traditional HMO (Blue Cross HMO Care - Large Group)](https://www.anthem.com/ca/calpers/find-care/)  | [BC Traditional Summary of Benefits](https://www.anthem.com/docs/public/inline/tradHMO-2022sob.pdf)   |
 | [Blue Shield Access+](https://myoptions.blueshieldca.com/calpers/calpers/_/plans_and_benefits)   | [Blue Shield Find a Provider](https://myoptions.blueshieldca.com/calpers/calpers/_/find_a_provider)      | [Blue Shield Access+ Summary of Benefits](https://www.blueshieldca.com//bsca/bsc/public/common/PortalComponents/sites/StreamDocumentServlet?fileName=SITES_Other_2022_PublicEmployeesBenefitRetirementSystemCalPERSAccessHMO0122SBC508.pdf)     |
 | [Blue Shield Trio](https://myoptions.blueshieldca.com/calpers/calpers/_/plans_and_benefits)    | [Blue Shield Find a Provider](https://myoptions.blueshieldca.com/calpers/calpers/_/find_a_provider)       | [Blue Shield Trio Summary of Benefits](https://www.blueshieldca.com//bsca/bsc/public/common/PortalComponents/sites/StreamDocumentServlet?fileName=SITES_Other_2022_PublicEmployeesBenefitRetirementSystemCalPERSTrioHMO0122SBC508.pdf)   |
 | [Health Net Salud y Mas](https://calpers.healthnetcalifornia.com/)    | [Health Net Find a provider](https://www.healthnet.com/portal/providerSearch.action?calpers=true)       | [HN Salud y Mas Summary of Benefits](https://calpers.healthnetcalifornia.com/content/dam/centene/healthnet/pdfs/groups/calpers-salud-sbc-2022.pdf)      |
