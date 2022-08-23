@@ -7,10 +7,14 @@ Table of Contents
 
 Dental and Vision Insurance become effective the 1st day of the following month. (Example: If you are hired on October 1st, then your insurance becomes effective November 1st)
 
-# Dental Insurance
-
+#Resources
 [FY21 Dental Handbook](https://www.calhr.ca.gov/benefits/Documents/dental-handbook-2021.pdf)<br>
-[Dental Coverage Overview](https://www.calhr.ca.gov/employees/Pages/dental-overview.aspx)<br>
+[Dental Coverage Overview](https://www.calhr.ca.gov/employees/Pages/dental-benefits.aspx)<br>
+
+# Dental Insurance
+The State offers three types of dental plans: Prepaid, Indemnity and PPO. 
+
+
 
 ## Pre-Paid Dental Plans
 The state pays 100% of the monthly premium for the prepaid plans, so there is no monthly premium cost share deducted from your pay. There are no claim forms, deductibles, or maximum allowable benefits.<br>
@@ -22,27 +26,38 @@ A prepaid dental plan pays its participating dentists a contracted monthly fee f
 While most dental services are performed at little or no charge to you, there may be a specific fixed charge for certain types of complex procedures such as root canals. There is a limit on the amount a prepaid provider can charge you for orthodontic services.<br>
 
 
-### Pre-Paid Dental Plans
-- [DeltaCare USA](https://www.deltadentalins.com/state/)
-- [MetLife](https://www.metlife.com/safeguard/soc/)
-- [Premier Access](https://www.socdhmo.com/)
-- [Western Dental](https://www.westerndental.com/en-us/western-dental-group-insurance/for-members/state-of-ca-employees)
+### Pre-Paid Dental Plans info
+- [DeltaCare USA](https://www.deltadentalins.com/state/); (800)422-4234
+- [MetLife](https://www.metlife.com/safeguard/soc/); (800)880-1800
+  - _Benefits provided by SafeGuard Health Plans, Inc., a MetLife company_
+- [Premier Access](https://www.socdhmo.com/); (888)534-3466
+- [Western Dental](https://www.westerndental.com/en-us/western-dental-group-insurance/for-members/state-of-ca-employees) (866)859-7525
 
 ## Indemnity Dental Plans
 
-Indemnity plans allow you to choose to receive services from any licensed dentist, although you may have higher out-of-pocket costs if you receive services from a “non-Delta” dentist. Through Delta Dental’s participating dentists, you have full access to specialty care and guaranteed benefits through Delta Dental’s large network of dentists throughout the United States and abroad.<br>
+Indemnity plans allow you to choose to receive services from any licensed dentist, although you may have higher out-of-pocket costs if you receive services from a “non-Delta” dentist. Through Delta Dental’s participating dentists, you have full access to specialty care and guaranteed benefits through Delta Dental’s large network of dentists throughout the United States and abroad.
 
 Delta Dental pays the dentist directly, based on the fee agreement between Delta Dental and the dentist. If the dentist’s charges exceed the fee paid by Delta Dental, you are responsible for paying the remainder of the bill and any applicable annual deductible.
+
+The amount of your monthly premium copayment is deducted from your monthly paycheck according to the number of enrolled dependents.
 
 | Plan | Who is Qualified | Employee Contribution |
 | :---         |     :---      |          :--- |
 | Delta Dental PPO premier - Basic   | For represented rank-and-file (in a Bargaining Unit) employees and their dependents    |  <ul><li>Party Code 1 (Self): $12.71</li><li>Party Code 2 (Self +1): $22.19</li><li>Party Code 3 (Family): $32.07  |
 | Delta Dental PPO premier - Enhanced     | For managerial, supervisory, confidential, exempt, & excluded employee and their dependents      | <ul><li>Party Code 1 (Self): $52.87</li><li>Party Code 2 (Self +1): $104.06</li><li>Party Code 3 (Family): $146.18 | 
 
-## Preferred Provider Option Dental Plan
-Delta Dental PPO offers higher benefit levels when you receive services from a participating PPO dentist. However, you may choose a non-PPO dentist and still be covered. When you receive services from a participating PPO dentist, your costs are based on a discounted fee agreement between Delta Dental and the PPO dentist.<br>
+### Indemnity Dental Plan info
+- [Delta Dental PPO plue premier](https://www1.deltadentalins.com/group-sites/state.html); (800)225-3368
 
-If you receive services from a dentist who is not a PPO contracted provider or a non-Delta dentist, you are responsible for paying the full bill directly to the dentist at the time of service and up to the billed amount. Your reimbursement from Delta Dental may be substantially lower. 
+## Preferred Provider Option Dental Plan
+Delta Dental PPO offers higher benefit levels when you receive services from a participating PPO dentist. However, you may choose a non-PPO dentist and still be covered. When you receive services from a participating PPO dentist, your costs are based on a discounted fee agreement between Delta Dental and the PPO dentist.
+
+Delta Dental PPO pays the dentist directly, based on the fee agreement between Delta Dental and the dentist. If the dentist’s charges exceed the fee paid by Delta Dental, you are responsible for paying the remainder of the bill and any applicable annual deductible.
+
+If you receive services from a dentist who is not a PPO contracted provider or a non-Delta dentist, you are responsible for paying the full bill directly to the dentist at the time of service and up to the billed amount. Your reimbursement from Delta Dental may be substantially lower.
+ 
+The amount of your monthly premium copayment is deducted from your monthly paycheck according to the number of enrolled dependents.
+
 | Employee Contribution  | 
 | ------------- | 
 | Party Code 1 (Self): $11.61 | 
