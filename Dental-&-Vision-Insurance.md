@@ -7,13 +7,12 @@ Table of Contents
 
 Dental and Vision Insurance become effective the 1st day of the following month. (Example: If you are hired on October 1st, then your insurance becomes effective November 1st)
 
-#Resources
-[FY21 Dental Handbook](https://www.calhr.ca.gov/benefits/Documents/dental-handbook-2021.pdf)<br>
+# Resources
+[2023 Dental Handbook](https://alliantbenefits.cld.bz/CalHR321/2023calhrdentalhandbook)<br>
 [Dental Coverage Overview](https://www.calhr.ca.gov/employees/Pages/dental-benefits.aspx)<br>
 
 # Dental Insurance
 The State offers three types of dental plans: Prepaid, Indemnity and PPO. 
-
 
 
 ## Pre-Paid Dental Plans
@@ -44,7 +43,7 @@ The amount of your monthly premium copayment is deducted from your monthly paych
 | Plan | Who is Qualified | Employee Contribution |
 | :---         |     :---      |          :--- |
 | Delta Dental PPO premier - Basic   | For represented rank-and-file (in a Bargaining Unit) employees and their dependents    |  <ul><li>Party Code 1 (Self): $12.71</li><li>Party Code 2 (Self +1): $22.19</li><li>Party Code 3 (Family): $32.07  |
-| Delta Dental PPO premier - Enhanced     | For managerial, supervisory, confidential, exempt, & excluded employee and their dependents      | <ul><li>Party Code 1 (Self): $52.87</li><li>Party Code 2 (Self +1): $104.06</li><li>Party Code 3 (Family): $146.18 | 
+| Delta Dental PPO premier - Enhanced     | For employees excluded from a bargaining unit and their dependents      | <ul><li>Party Code 1 (Self): $52.87</li><li>Party Code 2 (Self +1): $104.06</li><li>Party Code 3 (Family): $146.18 | 
 
 ### Indemnity Dental Plan info
 - [Delta Dental PPO plue premier](https://www1.deltadentalins.com/group-sites/state.html); (800)225-3368
