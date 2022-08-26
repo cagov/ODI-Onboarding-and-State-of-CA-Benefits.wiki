@@ -5,15 +5,15 @@
 
 
 # CalPERS Pension
-New State employees are automatically enrolled into the Miscellaneous Tier 1 plan, where the employee contribution is approximately 8% and the state's employer contribution is approximately 30%.
+New State employees are automatically enrolled into the Miscellaneous Tier 1 plan, where the employee contribution is approximately 8% and the state's employer contribution is approximately 32%.
 
 At Retirement: when an employee retires they will receive approximately 2% of the salary they earned at time of separation from the organization. 
 
 **Example:** Jane is hired by the state at an annual salary of $100,000.<br>
 Employee Contribution: an employee contributes approx. 8% of their salary to their pension. Therefore Jane is contributing approx. $8,000 annually to her pension<br>
-Employer Contribution: the state contributes approx. 30% of an employees salary to their pension. Therefore the state is contributing $30,000 annually to her pension.<br>
+Employer Contribution: the state contributes approx. 32% of an employees salary to their pension. Therefore the state is contributing $32,000 annually to her pension.<br>
 
-Annually, Jane has $38,000 put aside for her pension. In addition, when Jane retires she will receive $2,000 annually from the state.
+Annually, Jane has $40,000 put aside for her pension. In addition, when Jane retires she will receive $2,000 annually from the state.
 
 
 _please be aware this is an estimate as contribution amounts vary on a few factors (ex. employee has worked for the state in the past) AND rates are determined by CalPERS and changes may be implemented_
