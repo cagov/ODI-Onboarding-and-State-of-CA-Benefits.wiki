@@ -8,7 +8,7 @@ Table of Contents
 Dental and Vision Insurance become effective the 1st day of the following month. (Example: If you are hired on October 1st, then your insurance becomes effective November 1st)
 
 # Resources
-[2023 Dental & Vision Plan Deductions and Premiums](https://calhr.benefitsprograms.info/wp-content/uploads/2022/07/2023-Dental-and-Vision-Plan-Deduction-Codes-and-Premiums.pdf)
+[2023 Dental & Vision Plan Deductions and Premiums](https://calhr.benefitsprograms.info/wp-content/uploads/2022/07/2023-Dental-and-Vision-Plan-Deduction-Codes-and-Premiums.pdf)<br>
 [2023 Dental Handbook](https://alliantbenefits.cld.bz/CalHR321/2023calhrdentalhandbook)<br>
 [Dental Coverage Overview](https://www.calhr.ca.gov/employees/Pages/dental-benefits.aspx)<br>
 
