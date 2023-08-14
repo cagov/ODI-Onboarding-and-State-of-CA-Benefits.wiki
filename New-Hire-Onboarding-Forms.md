@@ -8,7 +8,7 @@ Some of these forms are for certain individuals to complete. View the [State Def
 
 | Form | Description | 
 | :--- |  :---       |   
-| [I-9](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/blob/main/I-9-.pdf)   | This document is to verify your eligibility to work for the U.S. <br />**Include a photocopy verifying your identification (social security & Driver's License or Passport)**. | 
+| [I-9](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/blob/cd41cd2014204410758757ee1255a8c13756ef84/I-9%20form.pdf)   | This document is to verify your eligibility to work in the U.S. Review page 2 of the form or [I-9 form guidance](https://www.uscis.gov/i-9-central/form-i-9-acceptable-documents) for information about acceptable documents. | 
 | [State employee race/ethnicity Questionnaire](https://www.calhr.ca.gov/Documents/calhr-1070.pdf) | Questions ask your Gender and Race/Ethnicity. There is a section where you can select not to disclose that information. The purpose of this form is for HR to monitor and evaluate the provision of equal employment opportunity and non-discriminatory practices. | 
 | [Employee Action Request (EAR)](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/blob/main/Employee%20Action%20Request%20(W4).pdf) | Equivalent to Federal W4 for withholding state and federal taxes |
 | [Annual/Sick/Vacation Leave Election](https://www.calhr.ca.gov/Documents/calhr-875.pdf) | Choose whether you want to lump vacation and sick leave together (annual leave). You will begin accruing all leave as soon as you start, however you can not use your accrued Annual or Vacation leave until you've been onboard 6 months. You can use your sick leave as soon as you begin accruing it. <br />**If form not submitted within 3 days, employee automatically enrolled in Vacation/Sick Leave** <br />[Read more about Leave](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Employee-Leave) | 
@@ -53,7 +53,7 @@ If you a current state employee joining ODI and
 If you are a student assistant then you only need to complete the following forms:
 
 - Oath of Office (in person with HR)
-- 1-9 
+- I-9 
 - State employee race/ethnicity Questionnaire
 - Employee Action Request (EAR)
 - Annual/Sick/Vacation Leave Election
@@ -62,4 +62,3 @@ If you are a student assistant then you only need to complete the following form
 - Direct Deposit
 - Designation of Person(s) Authorized to Receive Warrants
 - Self-Identify Disabilities (optional)
-
