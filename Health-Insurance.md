@@ -41,7 +41,7 @@ California offers three types of Health Insurance Plans: HMOs, PPOs & EPOs<br>
 ### HMO Options
 | HMO | Find Doctors | Summary of Benefits |
 | :---         |     :---      |          :--- |
-| [Anthem Blue Cross (Basic)](https://www.anthem.com/docs/inline/tradHMO-2021eoc.pdf) | [Traditional HMO (Blue Cross HMO Care - Large Group)](https://www.anthem.com/ca/calpers/find-care/)  | [BC Traditional Summary of Benefits](https://www.anthem.com/docs/inline/tradHMO-2023sob.pdf)   |
+| [Anthem Blue Cross (Basic)](https://www.anthem.com/docs/inline/Traditional-HMO_Benefit_Guide2024.pdf) | [Traditional HMO (Blue Cross HMO Care - Large Group)](https://www.anthem.com/ca/find-care/)  | [BC Traditional Summary of Benefits](https://www.anthem.com/docs/inline/PERS_TraditionalHMO_2024SOB.pdf)   |
 | [Blue Shield Access+](https://myoptions.blueshieldca.com/calpers/calpers/_/plans_and_benefits)   | [Blue Shield Find a Provider](https://myoptions.blueshieldca.com/calpers/calpers/_/find_a_provider)      | [Blue Shield Access+ Summary of Benefits](https://www.blueshieldca.com//bsca/bsc/public/common/PortalComponents/sites/StreamDocumentServlet?fileName=SITES_Other_2023_PublicEmployeesBenefitRetirementSystemCalPERSAccessHMO0123SBC.pdf)     |
 | [Blue Shield Trio](https://myoptions.blueshieldca.com/calpers/calpers/_/plans_and_benefits)    | [Blue Shield Find a Provider](https://myoptions.blueshieldca.com/calpers/calpers/_/find_a_provider)       | [Blue Shield Trio Summary of Benefits](https://www.blueshieldca.com//bsca/bsc/public/common/PortalComponents/sites/StreamDocumentServlet?fileName=SITES_Other_2023_PublicEmployeesBenefitRetirementSystemCalPERSTrioHMO0123SBC.pdf)   |
 | [Health Net SmartCare](https://calpers.healthnetcalifornia.com/)     | [Health Net Find a provider](https://www.healthnet.com/portal/providerSearch.action?calpers=true)      | [Health Net Summary of Benefits](https://calpers.healthnetcalifornia.com/content/dam/centene/healthnet/pdfs/groups/calpers-smartcare-sbc-2023.pdf)     |
@@ -54,12 +54,12 @@ California offers three types of Health Insurance Plans: HMOs, PPOs & EPOs<br>
 ### PPO Options
 | PPO | Find Doctors | Summary of Benefits |
 | :---         |     :---      |          :--- |
-| [Anthem - PERSPlatinum](https://www.anthem.com/docs/inline/PER-0122-PLAT.pdf)   | [Anthem Blue Cross PPO  - PERSChoice/PERSCare](https://www.anthem.com/ca/find-care/)   | [PERSChoice Summary of Benefits](https://www.anthem.com/docs/inline/PERS_Platinum_2023SOB.pdf)   |
-| [Anthem - PERSGold](https://www.anthem.com/docs/inline/PER-0122-GOLD.pdf)     | [Anthem Blue Cross Select PPO (PERS Select Providers)](https://www.anthem.com/ca/find-care/)     | [PERSSelect Summary of Benefits](https://www.anthem.com/docs/inline/PERS_Gold_2023SOB.pdf)    |
+| [Anthem - PERSPlatinum](https://www.anthem.com/docs/Platinum_Benefit_Guide2024.pdf)   | [Anthem Blue Cross PPO  - PERSChoice/PERSCare](https://www.anthem.com/ca/find-care/)   | [PERSPlatinum Summary of Benefits](https://www.anthem.com/docs/inline/PERS_Platinum_2024SOB.pdf)   |
+| [Anthem - PERSGold](https://www.anthem.com/docs/inline/Gold_Benefit_Guide2024.pdf)     | [Anthem Blue Cross Select PPO (PERS Select Providers)](https://www.anthem.com/ca/find-care/)     | [PERSSelect Summary of Benefits](https://www.anthem.com/docs/inline/PERS_Gold_2024SOB.pdf)    |
 
 ### EPO Options
 
 | EPO | Find Doctors | Summary of Benefits |
 | :---         |     :---      |          :--- |
-| [Anthem Blue Cross - Del Norte County only](https://www.anthem.com/docs/public/inline/CalPERS_290732250776CAMENABC.pdf)     | [Anthem Blue Cross Find a Provider](https://www11.anthem.com/ca/shared/f0/s0/t0/pw_e229104.pdf?refer=popcontent)       | [Anthem Blue Cross Summary of Benefits](https://www.anthem.com/docs/inline/delNorte_2023SOB.pdf)      |
+| [Anthem Blue Cross - Del Norte County only](https://www.anthem.com/docs/inline/Del-Norte-EPO_Benefit_Guide2024.pdf)     | [Anthem Blue Cross Find a Provider](https://www.anthem.com/docs/inline/Del-Norte-country.pdf)       | [Anthem Blue Cross Summary of Benefits](https://www.anthem.com/docs/inline/PERS_DelNorteEPO_2024SOB.pdf)      |
 | [Blue Shield](https://myoptions.blueshieldca.com/calpers/calpers/_/plans_and_benefits)      | [Blue Shield Find a Provider](https://myoptions.blueshieldca.com/calpers/calpers/_/find_a_provider)      | [Blue Shield Summary of Benefits](https://www.blueshieldca.com//bsca/bsc/public/common/PortalComponents/sites/StreamDocumentServlet?fileName=SITES_Other_2023_PublicEmployeesBenefitRetirementSystemCalPERSEPO0123SBC.pdf)      |
