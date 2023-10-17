@@ -8,9 +8,9 @@ Table of Contents
 Dental and Vision Insurance become effective the 1st day of the following month. (Example: If you are hired on October 1st, then your insurance becomes effective November 1st)
 
 # Resources
-[2023 Dental & Vision Plan Deductions and Premiums](https://calhr.benefitsprograms.info/wp-content/uploads/2022/07/2023-Dental-and-Vision-Plan-Deduction-Codes-and-Premiums.pdf)<br>
-[2023 Dental Handbook](https://alliantbenefits.cld.bz/CalHR321/2023calhrdentalhandbook)<br>
-[Dental Coverage Overview](https://www.calhr.ca.gov/employees/Pages/dental-benefits.aspx)<br>
+[2024 Dental & Vision Plan Deductions and Premiums](https://calhr.benefitsprograms.info/wp-content/uploads/2023/08/FINAL_2024-Dental-and-Vision-Plan-Deduction-Codes-and-Premiums-2.pdf)<br>
+[2024 Dental Handbook](https://calhr.benefitsprograms.info/wp-content/uploads/2023/08/FINAL_2024-Dental-Active-Handbook.pdf)<br>
+[Dental Coverage Overview](https://calhr.benefitsprograms.info/state-employee/general-benefits/dental/)<br>
 
 # Dental Insurance
 The State offers three types of dental plans: Prepaid, Indemnity and PPO. 
@@ -70,8 +70,9 @@ Enrollment into the state's Basic Vision Plan is automatic. The state is respons
 
 Set up and view your basic vision insurance by visiting the [VSP website](https://stateofcaemployee.vspforme.com/)
 
+[Vision Overview](https://calhr.benefitsprograms.info/state-employee/general-benefits/vision/)
+[Vision Benefit Summary](https://calhr.benefitsprograms.info/wp-content/uploads/2023/08/Final_2024-Vision-Member-Benefit-Summary-Active-Employees.pdf)
 
-[Vision Premiums](https://www.calhr.ca.gov/benefits/Pages/vision-premiums.aspx)
 
 | Premier Vision Plan | When to Enroll | Employer /Employee Contribution |
 | :---         |     :---      |          :--- |
