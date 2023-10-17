@@ -70,7 +70,7 @@ Enrollment into the state's Basic Vision Plan is automatic. The state is respons
 
 Set up and view your basic vision insurance by visiting the [VSP website](https://stateofcaemployee.vspforme.com/)
 
-[Vision Overview](https://calhr.benefitsprograms.info/state-employee/general-benefits/vision/)
+[Vision Overview](https://calhr.benefitsprograms.info/state-employee/general-benefits/vision/)<br>
 [Vision Benefit Summary](https://calhr.benefitsprograms.info/wp-content/uploads/2023/08/Final_2024-Vision-Member-Benefit-Summary-Active-Employees.pdf)
 
 
