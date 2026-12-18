@@ -9,7 +9,7 @@ Table of Contents
 # Health Insurance
 Health Insurance becomes effective the 1st day of the following month. (Example: If you are hired on October 5th, then your health insurance becomes effective November 1st)
 
-### [Health insurance Plans Overview](https://www.calpers.ca.gov/members/health-benefits/plans-and-rates)<br>		
+### [Health Insurance Plans Overview](https://www.calpers.ca.gov/members/health-benefits/plans-and-rates)<br>		
 * See which plans are available in your area. Enter your [zip code here](https://www.calpers.ca.gov/page/active-members/health-benefits/plans-and-rates/zip-search)<br>
 * View & compare contribution amounts with the [Benefits Calculator](https://eservices.calhr.ca.gov/BenefitsCalculatorExternal/)
   * If you were hired as any of the following, select "Excluded":
