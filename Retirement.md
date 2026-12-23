@@ -1,8 +1,8 @@
-# Retirement benefits
+**Retirement benefits**
 
 The state offers retirement benefits to help you prepare for your future. Depending on your eligibility, these benefits include a pension, retirement savings plans, and health and dental coverage after retirement.
 
-### Table of contents
+**Table of contents**
 
 - [CalPERS pension](#calpers-pension)
 - [401(k) and 457(b) retirement savings plans](#401k-and-457b-retirement-savings-plans)
@@ -13,7 +13,7 @@ The state offers retirement benefits to help you prepare for your future. Depend
 
 The California Public Employees' Retirement System (CalPERS) provides eligible employees with a monthly pension after retirement. Your pension provides income for the rest of your life.
 
-## Which pension formula applies to me?
+**Which pension formula applies to me?**
 
 Your retirement formula depends on your CalPERS membership date, employment history, and retirement classification.
 
@@ -22,7 +22,7 @@ Your retirement formula depends on your CalPERS membership date, employment hist
 
 Log in to [myCalPERS](https://my.calpers.ca.gov/) to find your retirement formula.
 
-## How much do I contribute?
+**How much do I contribute?**
 
 Both you and the state contribute to your pension while you work. Your contribution is automatically deducted from your paycheck.
 
@@ -32,7 +32,7 @@ Most ODI represented employees are in Bargaining Unit 1 – Professional, Admini
 
 To find your contribution rate, review your [bargaining unit contract on the CalHR website](https://www.calhr.ca.gov/about-calhr/divisions-programs/labor-relations/bargaining-contracts/) or contact the Talent Team.
 
-## How is my pension calculated?
+**How is my pension calculated?**
 
 Your pension is based on three factors:
 
@@ -46,7 +46,7 @@ CalPERS uses the following formula to calculate your pension:
 
 Your pension payment is based on this formula, not the total amount you and the state contribute.
 
-## How much could I receive when I retire?
+**How much could I receive when I retire?**
 
 Let's look at two employees, Jane and Matt. Both retire with 25 years of service credit and a final compensation of $100,000 per year.
 
@@ -77,7 +77,7 @@ When your membership begins depends on when CalPERS receives your completed form
 
 # 401(k) and 457(b) retirement savings plans
 
-## What is Savings Plus?
+**What is Savings Plus?**
 
 [Savings Plus](https://www.savingsplusnow.com/) is the state's voluntary retirement savings program. It offers two plans to help you save for retirement in addition to your pension:
 
@@ -86,7 +86,7 @@ When your membership begins depends on when CalPERS receives your completed form
 
 You can enroll in one or both plans. Your contributions are deducted from your paycheck and deposited into your retirement savings account. The state does not match your regular contributions.
 
-## What is the difference between the two plans?
+**What is the difference between the two plans?**
 
 Both plans help you save for retirement. However, they have different rules for taking money out and making extra contributions.
 
@@ -101,7 +101,7 @@ Withdrawals may be subject to taxes. Special rules and exceptions may also apply
 
 You cannot use both types of catch-up contributions in your 457(b) plan during the same year.
 
-## Are there fees?
+**Are there fees?**
 
 Savings Plus charges the following fees every three months for each plan you enroll in:
 
@@ -112,7 +112,7 @@ If you enroll in both plans, you pay fees for each plan. Additional investment f
 
 Review the [Savings Plus fee information](https://www.savingsplusnow.com/rsc-preauth/forms-and-resources/about/fee-disclosure/) for current fees.
 
-## How do I enroll?
+**How do I enroll?**
 
 Visit [Savings Plus](https://www.savingsplusnow.com/) to compare plans, learn about your options, and enroll.
 
@@ -128,11 +128,11 @@ If you qualify for PST:
 - You contribute 7.5% of your gross pay before taxes.
 - The state does not contribute to your PST account.
 
-### What happens if I leave state service?
+**What happens if I leave state service?**
 
 You can close your PST account and withdraw your balance 90 days after the last transaction appears in your account. Taxes may apply.
 
-### What happens if I become eligible for CalPERS?
+**What happens if I become eligible for CalPERS?**
 
 Your PST contributions stop, and your CalPERS contributions begin.
 
@@ -140,7 +140,7 @@ Savings Plus automatically transfers your full PST account balance to a 457(b) r
 
 Learn more about the [PST Employees Retirement Program](https://www.savingsplusnow.com/rsc-preauth/forms-and-resources/PST/).
 
-## Questions about Savings Plus or PST?
+**Questions about Savings Plus or PST?**
 
 Contact Savings Plus directly:
 
@@ -160,7 +160,7 @@ To qualify, you generally must:
 - Receive a monthly retirement payment.
 - Be eligible for state health coverage when you leave state employment.
 
-## How much will the state pay toward my health coverage?
+**How much will the state pay toward my health coverage?**
 
 The amount the state pays toward your health coverage depends on your hire date, bargaining unit or employee designation, and years of qualifying state service.
 
@@ -178,7 +178,7 @@ Most state employees fall under a 20-year or 25-year vesting schedule.
 
 Once you qualify for 50% of the state's contribution, your percentage increases by 5 percentage points for each additional year of qualifying service until you reach 100%.
 
-## Example
+**Example**
 
 An employee hired in 2027 who falls under the 25-year vesting schedule would qualify for:
 
@@ -190,13 +190,13 @@ Being fully vested means you qualify for 100% of the state's contribution. It do
 
 If your health plan costs more than the state's contribution, you pay the difference.
 
-## How do I check my vesting schedule?
+**How do I check my vesting schedule?**
 
 1. Log in to [myCalPERS](https://my.calpers.ca.gov/).
 2. Select the Health tab.
 3. Select Health Vesting.
 
-## Learn more
+**Learn more**
 
 - [CalPERS Health Vesting 101](https://news.calpers.ca.gov/health-vesting-101/)
 - [CalPERS retiree health eligibility and enrollment](https://www.calpers.ca.gov/retirees/health-and-medicare/eligibility-and-enrollment)
@@ -215,4 +215,4 @@ Dental coverage has its own enrollment, cost, and eligibility rules. Your dental
 
 Visit [CalHR's retiree dental benefits webpage](https://benefits.calhr.ca.gov/state-retirees/retiree-dental-benefits/) to learn about available plans, costs, and enrollment.
 
-Contact the Talent Team if you have questions about your eligibility or benefits.
+Contact CalHR or the Talent Team if you have questions about your eligibility or benefits.
