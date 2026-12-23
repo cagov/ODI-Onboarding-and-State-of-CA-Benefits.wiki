@@ -1,79 +1,92 @@
 Table of Contents
 * [Dental Insurance](#dental-insurance)
-  * [Pre-Paid Dental Plans](#pre-paid-dental-plans)
-  * [Indemnity Dental Plans](#indemnity-dental-plans)
-  * [Preferred Provider Option Dental Plan](#preferred-provider-option-dental-plan)
+  * [Check Your Eligibility](#check-your-eligibility)
+  * [DHMO Plans](#dhmo-plans)
+  * [PPO Plans](#ppo-plans)
+  * [2027 Dental Plan Options](#2027-dental-plan-options)
 * [Vision Insurance](#vision-insurance)
 
 Dental and Vision Insurance become effective the 1st day of the following month. (Example: If you are hired on October 1st, then your insurance becomes effective November 1st)
 
 # Resources
-[2024 Dental & Vision Plan Deductions and Premiums](https://calhr.benefitsprograms.info/wp-content/uploads/2023/08/FINAL_2024-Dental-and-Vision-Plan-Deduction-Codes-and-Premiums-2.pdf)<br>
-[2024 Dental Handbook](https://calhr.benefitsprograms.info/wp-content/uploads/2023/08/FINAL_2024-Dental-Active-Handbook.pdf)<br>
-[Dental Coverage Overview](https://calhr.benefitsprograms.info/state-employee/general-benefits/dental/)<br>
+- [Employee Dental Benefits](https://benefits.calhr.ca.gov/state-employees/general-benefits/dental/)
+  - [Understanding Your Dental Plan Choices](https://benefits.calhr.ca.gov/wp-content/uploads/sites/362/2026/08/CalHR_UnderstandDentalChoices_8.5x11_Flyer_072126_vp.pdf)
+  - [Dental Bookshelf](https://benefits.calhr.ca.gov/open-enrollment/virtual-library/dental-bookshelf/) - 2027 dental handbook, plan highlights, evidence of coverage and FAQs
+- [Employee Vision Benefits](https://benefits.calhr.ca.gov/state-employees/general-benefits/vision/)
+  - [Vision Bookshelf](https://benefits.calhr.ca.gov/open-enrollment/virtual-library/vision-bookshelf/) - 2027 vision handbook, VSP benefits summary and how-to-enroll guide
+- [Dental and Vision Plan Deduction Codes and Premiums](https://benefits.calhr.ca.gov/dental-and-vision-plan-deduction-codes-and-premiums/)
 
 # Dental Insurance
-The State offers three types of dental plans: Prepaid, Indemnity and PPO. 
+The State offers two types of dental plans: Dental Health Maintenance Organization (DHMO) plans and Preferred Provider Organization (PPO) plans. 
+<br>
+Beginning January 1, 2027, both types are offered through two carriers, Delta Dental and MetLife. Monthly premiums change each year, so check the current amounts on CalHR's [Dental and Vision Plan Deduction Codes and Premiums](https://benefits.calhr.ca.gov/dental-and-vision-plan-deduction-codes-and-premiums/) page.
 
+## Check Your Eligibility
+Your dental plan options depend on your bargaining unit, employee classification and length of state service. For example, some employees may only be eligible for DHMO plans during their first 24 months of state employment. Contact the Talent Team to confirm which plans you are eligible for.
 
+If keeping your current dentist is important, check the plan's network before you enroll. The biggest difference between the Delta Dental and MetLife PPO plans is their provider networks.
 
-## Pre-Paid Dental Plans
-The state pays 100% of the monthly premium for the prepaid plans, so there is no monthly premium cost share deducted from your pay. There are no claim forms, deductibles, or maximum allowable benefits.<br>
+## DHMO Plans
+DHMO plans are usually the lower-cost option. The state pays 100% of the monthly premium, so no premium is deducted from your pay. DHMO plans work best if you are comfortable choosing a dentist from the plan's network.
 
-Prepaid plans provide dental services through pre-selected participating dentists throughout California. When you enroll in one of these plans, you select a dentist from the list of dentists who participate in the plan you have chosen. You may change dentists to another dentist who participates in your plan upon your request, or if your dentist leaves the plan. You may change dental plans if you move and your plan has no participating dentists within 50 miles of your new residence.<br>
+With a DHMO plan:
+- You must choose a dentist in the DHMO network when you enroll
+- There are no claim forms to file
+- You need a referral to see a specialist
+- You usually pay set copays for services instead of a percentage of the cost
+- Out-of-network care generally isn't covered, except for emergencies
+- There is no out-of-state coverage
 
-A prepaid dental plan pays its participating dentists a contracted monthly fee for each person enrolled in the plan served by that dentist. In return, the dentist provides all basic, preventive, and diagnostic services (e.g., cleanings, checkups, x-rays, fillings, oral surgery, and treatment of tooth pulp and gums).<br> 
+You may change to another dentist in your plan's network at your request, or if your dentist leaves the plan. You may change dental plans if you move and your plan has no participating dentists within 50 miles of your new residence.
 
-While most dental services are performed at little or no charge to you, there may be a specific fixed charge for certain types of complex procedures such as root canals. There is a limit on the amount a prepaid provider can charge you for orthodontic services.<br>
-
-
-### Pre-Paid Dental Plans info
+### DHMO Plan Contacts
 - [DeltaCare USA](https://www.deltadentalins.com/state/); (800)422-4234
-- [MetLife](https://www.metlife.com/safeguard/soc/); (800)880-1800
+- [MetLife Select DHMO](https://www.metlife.com/safeguard/soc/); (800)880-1800
   - _Benefits provided by SafeGuard Health Plans, Inc., a MetLife company_
-- [Premier Access](https://www.socdhmo.com/); (888)534-3466
-- [Western Dental](https://www.westerndental.com/en-us/western-dental-group-insurance/for-members/state-of-ca-employees) (866)859-7525
 
-## Indemnity Dental Plans
+_Western Dental, Premier Access and MetLife Enhanced prepaid plans ended December 31, 2026. Members of those plans who did not choose a new plan were moved to MetLife Select DHMO._
 
-Indemnity plans allow you to choose to receive services from any licensed dentist, although you may have higher out-of-pocket costs if you receive services from a “non-Delta” dentist. Through Delta Dental’s participating dentists, you have full access to specialty care and guaranteed benefits through Delta Dental’s large network of dentists throughout the United States and abroad.
+## PPO Plans
+PPO plans give you more flexibility. You can visit almost any licensed dentist, but you will usually pay less when you use an in-network dentist. An in-network dentist has agreed to lower rates with the carrier, which typically means lower out-of-pocket costs and simpler claims.
 
-Delta Dental pays the dentist directly, based on the fee agreement between Delta Dental and the dentist. If the dentist’s charges exceed the fee paid by Delta Dental, you are responsible for paying the remainder of the bill and any applicable annual deductible.
+With a PPO plan:
+- You can visit any dentist, in or out of network
+- You don't need a referral to see a specialist
+- You pay less when you use an in-network dentist
+- You have coverage outside California
 
-The amount of your monthly premium copayment is deducted from your monthly paycheck according to the number of enrolled dependents.
+If you see an out-of-network dentist, you pay the difference between what the plan allows and what the dentist charges.
 
-| Plan | Who is Qualified | Employee Contribution |
-| :---         |     :---      |          :--- |
-| Delta Dental PPO premier - Basic   | For represented rank-and-file (in a Bargaining Unit) employees and their dependents    |  <ul><li>Party Code 1 (Self): $12.71</li><li>Party Code 2 (Self +1): $22.19</li><li>Party Code 3 (Family): $32.07  |
-| Delta Dental PPO premier - Enhanced     | For managerial, supervisory, confidential, exempt, & excluded employee and their dependents      | <ul><li>Party Code 1 (Self): $52.87</li><li>Party Code 2 (Self +1): $104.06</li><li>Party Code 3 (Family): $146.18 | 
+Your share of the monthly premium is deducted from your paycheck based on the number of dependents you enroll. For excluded employees enrolled in Delta Dental PPO Premium or MetLife PPO Plus, the state does not contribute toward the premium, so you pay the full amount.
 
-### Indemnity Dental Plan info
-- [Delta Dental PPO plue premier](https://www1.deltadentalins.com/group-sites/state.html); (800)225-3368
+### PPO Plan Contacts
+- [Delta Dental](https://www.deltadentalins.com/state/); (800)225-3368
+- [MetLife](https://www.metlife.com/safeguard/soc/); (800)880-1800
 
-## Preferred Provider Option Dental Plan
-Delta Dental PPO offers higher benefit levels when you receive services from a participating PPO dentist. However, you may choose a non-PPO dentist and still be covered. When you receive services from a participating PPO dentist, your costs are based on a discounted fee agreement between Delta Dental and the PPO dentist.
+## 2027 Dental Plan Options
+| Delta Dental Plan | MetLife Plan | Who Can Enroll | Plan Features |
+| :---         | :---         | :---         | :---         |
+| DeltaCare USA (DHMO) | Select DHMO | All employees | Lower, predictable costs; routine preventive care; network dentists only; no out-of-state coverage |
+| PPO Standard (formerly "PPO") | PPO Access | Excluded and represented employees | Lower payroll deduction; covers preventive care such as exams and cleanings; designed for limited major dental work |
+| PPO Essential (formerly "PPO Plus Premier Basic") | PPO Core | Represented (Bargaining Unit) employees | Balanced monthly cost and coverage; includes occasional dental work such as fillings and crowns |
+| PPO Premium (formerly "PPO Plus Premier Enhanced") | PPO Plus | Excluded employees (managerial, supervisory, confidential, exempt) | Enhanced coverage for major dental work; lower out-of-pocket costs when care is needed |
 
-Delta Dental PPO pays the dentist directly, based on the fee agreement between Delta Dental and the dentist. If the dentist’s charges exceed the fee paid by Delta Dental, you are responsible for paying the remainder of the bill and any applicable annual deductible.
-
-If you receive services from a dentist who is not a PPO contracted provider or a non-Delta dentist, you are responsible for paying the full bill directly to the dentist at the time of service and up to the billed amount. Your reimbursement from Delta Dental may be substantially lower.
- 
-The amount of your monthly premium copayment is deducted from your monthly paycheck according to the number of enrolled dependents.
-
-| Employee Contribution  | 
-| ------------- | 
-| Party Code 1 (Self): $11.61 | 
-| Party Code 2 (Self +1): $22.58 | 
-| Party Code 3 (Family): $33.97 |
+_Eligibility is subject to the rules in [Check Your Eligibility](#check-your-eligibility). To compare benefits in detail, see the plan highlights and evidence of coverage documents on the [Dental Bookshelf](https://benefits.calhr.ca.gov/open-enrollment/virtual-library/dental-bookshelf/)._
 
 # Vision Insurance
-Enrollment into the state's Basic Vision Plan is automatic. The state is responsible for paying the monthly premium ($8.27) to VSP for the Basic Plan. Employees and their eligible dependents are required to pay a $10 deductible for an eye examination and a $25 deductible for materials (frame and/or lenses) if needed.<br>
+Enrollment into the state's Basic Vision Plan is automatic, and the state pays the full monthly premium. You can upgrade to the Premier Vision Plan for a small monthly cost.
 
-Set up and view your basic vision insurance by visiting the [VSP website](https://stateofcaemployee.vspforme.com/)
+When you use a VSP network doctor, you pay:
+- A $10 copay for an eye exam ($0 at a VSP Premier Edge location)
+- A $25 copay for eyewear (frames and/or lenses) on the Basic Plan, or a $10 copay on the Premier Plan
 
-[Vision Overview](https://calhr.benefitsprograms.info/state-employee/general-benefits/vision/)<br>
-[Vision Benefit Summary](https://calhr.benefitsprograms.info/wp-content/uploads/2023/08/Final_2024-Vision-Member-Benefit-Summary-Active-Employees.pdf)
+Set up and view your vision benefits on the [VSP website](https://stateofcaemployee.vspforme.com/); (800)400-4569
+
+[Vision Overview](https://benefits.calhr.ca.gov/state-employees/general-benefits/vision/)<br>
+ - [2027 Employee Vision Handbook](https://benefits.calhr.ca.gov/wp-content/uploads/sites/362/2026/08/8.-State-of-CA-Employees_2027-VisionHandbook_Final_508.pdf)<br>
+ - [Vision Bookshelf](https://benefits.calhr.ca.gov/open-enrollment/virtual-library/vision-bookshelf/) - VSP Member Benefits Summary and How to Enroll Guide
 
 
 | Premier Vision Plan | When to Enroll | Employer /Employee Contribution |
 | :---         |     :---      |          :--- |
-| All active state employees are eligible to enroll in the Premier Vision Plan for a small monthly employee cost share. The Premier Vision Plan enables employees to get a higher allowance for frames and contacts, fully covered progressive lenses, and more discounts. [State of CA Vision Plan Coverage](https://drive.google.com/file/d/1I92Z0f8yS3hSKBGldelVvMdrfrgORPr1/view?usp=sharing)   | within 60 days of new hire start date/newly eligible status or during Open Enrollment [Vision Insurance Enrollment](https://drive.google.com/file/d/1U3Y9xx7d4gVpNbOkjyRNXrhNN4sBkQ8N/view?usp=sharing)<br>If you elect the Premier Plan, any dependents you wish to cover must also be enrolled by you into the Premier Plan coverage. You cannot choose to enroll in both the Basic and Premier Vision Plan coverage at the same time, or split your enrollment leaving any dependents on the Basic Vision Plan.      | Employer Contribution: $8.27 Employee Contribution:<ul><li>Party Code 1 (Self): $8.46</li><li>Party Code 2 (Self +1): $16.92</li><li>Party Code 3 (Family): $27.24   |
+| All active state employees are eligible to enroll in the Premier Vision Plan for a small monthly employee cost share. The Premier Vision Plan enables employees to get a higher allowance for frames and contacts, fully covered progressive lenses, and more discounts.   | within 60 days of new hire start date/newly eligible status or during Open Enrollment [Vision Plan Enrollment Authorization (STD 700)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std700.pdf)<br>If you elect the Premier Plan, any dependents you wish to cover must also be enrolled by you into the Premier Plan coverage. You cannot choose to enroll in both the Basic and Premier Vision Plan coverage at the same time, or split your enrollment leaving any dependents on the Basic Vision Plan.      | The state pays an amount equal to the Basic Plan premium, and you pay the rest. See the [current premiums](https://benefits.calhr.ca.gov/dental-and-vision-plan-deduction-codes-and-premiums/).   |
