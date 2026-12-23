@@ -17,9 +17,9 @@ Dental and Vision Insurance become effective the 1st day of the following month.
 - [Dental and Vision Plan Deduction Codes and Premiums](https://benefits.calhr.ca.gov/dental-and-vision-plan-deduction-codes-and-premiums/)
 
 # Dental Insurance
-The State offers two types of dental plans: Dental Health Maintenance Organization (DHMO) plans and Preferred Provider Organization (PPO) plans. 
+The State offers two types of dental plans: Dental Health Maintenance Organization (DHMO) plans and Preferred Provider Organization (PPO) plans. Monthly premiums change each year, so check the current amounts on CalHR's [Dental and Vision Plan Deduction Codes and Premiums](https://benefits.calhr.ca.gov/dental-and-vision-plan-deduction-codes-and-premiums/) page.<br> 
 <br>
-Beginning January 1, 2027, both types are offered through two carriers, Delta Dental and MetLife. Monthly premiums change each year, so check the current amounts on CalHR's [Dental and Vision Plan Deduction Codes and Premiums](https://benefits.calhr.ca.gov/dental-and-vision-plan-deduction-codes-and-premiums/) page.
+_Beginning January 1, 2027, both types are offered through two carriers, Delta Dental and MetLife. 
 
 ## Check Your Eligibility
 Your dental plan options depend on your bargaining unit, employee classification and length of state service. For example, some employees may only be eligible for DHMO plans during their first 24 months of state employment. Contact the Talent Team to confirm which plans you are eligible for.
