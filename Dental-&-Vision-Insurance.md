@@ -10,16 +10,16 @@ Dental and Vision Insurance become effective the 1st day of the following month.
 
 # Resources
 - [Employee Dental Benefits](https://benefits.calhr.ca.gov/state-employees/general-benefits/dental/)
-  - [Understanding Your Dental Plan Choices](https://benefits.calhr.ca.gov/wp-content/uploads/sites/362/2026/08/CalHR_UnderstandDentalChoices_8.5x11_Flyer_072126_vp.pdf)
   - [Dental Bookshelf](https://benefits.calhr.ca.gov/open-enrollment/virtual-library/dental-bookshelf/) - 2027 dental handbook, plan highlights, evidence of coverage and FAQs
+- [Understanding Your Dental Plan Choices](https://benefits.calhr.ca.gov/wp-content/uploads/sites/362/2026/08/CalHR_UnderstandDentalChoices_8.5x11_Flyer_072126_vp.pdf)
 - [Employee Vision Benefits](https://benefits.calhr.ca.gov/state-employees/general-benefits/vision/)
   - [Vision Bookshelf](https://benefits.calhr.ca.gov/open-enrollment/virtual-library/vision-bookshelf/) - 2027 vision handbook, VSP benefits summary and how-to-enroll guide
 - [Dental and Vision Plan Deduction Codes and Premiums](https://benefits.calhr.ca.gov/dental-and-vision-plan-deduction-codes-and-premiums/)
 
 # Dental Insurance
-The State offers two types of dental plans: Dental Health Maintenance Organization (DHMO) plans and Preferred Provider Organization (PPO) plans. Monthly premiums change each year, so check the current amounts on CalHR's [Dental and Vision Plan Deduction Codes and Premiums](https://benefits.calhr.ca.gov/dental-and-vision-plan-deduction-codes-and-premiums/) page.<br> 
+The State offers two types of dental plans: Dental Health Maintenance Organization (DHMO) plans and Preferred Provider Organization (PPO) plans. Monthly premiums change each year, so check the current amounts on CalHR's [Dental and Vision Plan Deduction Codes and Premiums](https://benefits.calhr.ca.gov/dental-and-vision-plan-deduction-codes-and-premiums/) page.<br>
 <br>
-_Beginning January 1, 2027, both types are offered through two carriers, Delta Dental and MetLife. 
+Beginning January 1, 2027, both types are offered through two carriers, Delta Dental and MetLife.
 
 ## Check Your Eligibility
 Your dental plan options depend on your bargaining unit, employee classification and length of state service. For example, some employees may only be eligible for DHMO plans during their first 24 months of state employment. Contact the Talent Team to confirm which plans you are eligible for.
@@ -80,13 +80,16 @@ When you use a VSP network doctor, you pay:
 - A $10 copay for an eye exam ($0 at a VSP Premier Edge location)
 - A $25 copay for eyewear (frames and/or lenses) on the Basic Plan, or a $10 copay on the Premier Plan
 
+**Hearing discounts:** VSP members and their families can get discounts on hearing aids through [TruHearing](https://www.vsp.com/offers/special-offers/hearing-aids/truhearing), including a reduced-cost hearing exam and a free online hearing test.
+
 Set up and view your vision benefits on the [VSP website](https://stateofcaemployee.vspforme.com/); (800)400-4569
 
 [Vision Overview](https://benefits.calhr.ca.gov/state-employees/general-benefits/vision/)<br>
- - [2027 Employee Vision Handbook](https://benefits.calhr.ca.gov/wp-content/uploads/sites/362/2026/08/8.-State-of-CA-Employees_2027-VisionHandbook_Final_508.pdf)<br>
+ - [2027 Employee Vision Handbook](https://benefits.calhr.ca.gov/wp-content/uploads/sites/362/2026/08/8.-State-of-CA-Employees_2027-VisionHandbook_Final_508.pdf)<br> 
  - [Vision Bookshelf](https://benefits.calhr.ca.gov/open-enrollment/virtual-library/vision-bookshelf/) - VSP Member Benefits Summary and How to Enroll Guide
 
 
-| Premier Vision Plan | When to Enroll | Employer /Employee Contribution |
+| Vision Plan | When to Enroll | Employer /Employee Contribution |
 | :---         |     :---      |          :--- |
-| All active state employees are eligible to enroll in the Premier Vision Plan for a small monthly employee cost share. The Premier Vision Plan enables employees to get a higher allowance for frames and contacts, fully covered progressive lenses, and more discounts.   | within 60 days of new hire start date/newly eligible status or during Open Enrollment [Vision Plan Enrollment Authorization (STD 700)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std700.pdf)<br>If you elect the Premier Plan, any dependents you wish to cover must also be enrolled by you into the Premier Plan coverage. You cannot choose to enroll in both the Basic and Premier Vision Plan coverage at the same time, or split your enrollment leaving any dependents on the Basic Vision Plan.      | The state pays an amount equal to the Basic Plan premium, and you pay the rest. See the [current premiums](https://benefits.calhr.ca.gov/dental-and-vision-plan-deduction-codes-and-premiums/).   |
+| **Basic Vision Plan** - All eligible state employees and their eligible dependents are covered by the Basic Vision Plan at no cost, through VSP's Advantage network of doctors. | Automatic when you are hired. No form is needed. | The state pays the full premium. There is no cost to you. |
+| **Premier Vision Plan** - All active state employees are eligible to enroll in the Premier Vision Plan for a small monthly employee cost share. The Premier Vision Plan enables employees to get a higher allowance for frames and contacts, fully covered progressive lenses, and more discounts, through VSP's Choice network of doctors.   | within 60 days of new hire start date/newly eligible status or during Open Enrollment [Vision Plan Enrollment Authorization (STD 700)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std700.pdf)<br>If you elect the Premier Plan, any dependents you wish to cover must also be enrolled by you into the Premier Plan coverage. You cannot choose to enroll in both the Basic and Premier Vision Plan coverage at the same time, or split your enrollment leaving any dependents on the Basic Vision Plan.      | The state pays an amount equal to the Basic Plan premium, and you pay the rest. See the [current premiums](https://benefits.calhr.ca.gov/dental-and-vision-plan-deduction-codes-and-premiums/).   |
