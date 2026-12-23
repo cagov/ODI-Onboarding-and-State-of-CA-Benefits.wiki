@@ -55,7 +55,7 @@ Summary of Benefits and Evidence of Coverage documents for every plan are availa
 | Sutter Health Plan HMO (new for 2027; select areas of Placer, Sacramento, San Joaquin, Stanislaus, Solano, and Yolo counties) | [Sutter Health Plan for CalPERS Members](https://sutterhealthplan.org/calpers) | [Sutter Health Plan for CalPERS Members](https://sutterhealthplan.org/calpers) |
 | Western Health Advantage HMO | [Western Health Find a Provider](https://www.westernhealth.com/calpers/provider-search/) | [Western Health Advantage for CalPERS Members](https://www.westernhealth.com/calpers/plans-and-benefits/) |
 
-_UnitedHealthcare SignatureValue Alliance and Harmony are no longer offered as of January 1, 2027. [Learn more about the UnitedHealthcare plan removal](https://www.calpers.ca.gov/members/health-benefits/plans-and-rates/unitedhealthcare-basic-health-plans-removal-for-2027)._
+_United Healthcare SignatureValue Alliance and Harmony are no longer offered as of January 1, 2027. [Learn more about the United Healthcare plan removal](https://www.calpers.ca.gov/members/health-benefits/plans-and-rates/unitedhealthcare-basic-health-plans-removal-for-2027)._
 
 ### PPO Options
 | PPO | Find Doctors | Plan Information |
