@@ -1,8 +1,6 @@
-# Additional employee benefits
-
 The state offers benefits to help you manage expenses, support your well-being, protect your financial future, and feel connected at work.
 
-## Table of contents
+**Table of contents**
 
 **Reimbursement accounts**
 
@@ -29,7 +27,7 @@ The state offers benefits to help you manage expenses, support your well-being, 
 
 - [Employee Engagement Program – Thrive Together](#employee-engagement-program--thrive-together)
 - [Merit Award Program – Your Impact](#merit-award-program--your-impact)
-- [Employee recognition at ODI](#employee-recognition-at-ODI)
+- [Employee recognition at ODI](#employee-recognition-at-odi)
 
 **Employee representation**
 
@@ -48,11 +46,11 @@ FlexElect offers two types of reimbursement accounts:
 - Medical Reimbursement Account (MRA)
 - Dependent Care Reimbursement Account (DCRA)
 
-### How does it work?
+**How does it work?**
 
 You choose how much money to set aside from your paycheck each month. When you pay for an eligible expense, you submit a claim to receive money from your account.
 
-### Who qualifies?
+**Who qualifies?**
 
 You generally qualify if you work at least half-time in a permanent position. Some temporary employees may also qualify.
 
@@ -60,7 +58,7 @@ Permanent intermittent employees do not qualify for reimbursement accounts.
 
 Contact the Talent Team if you have questions about your eligibility.
 
-### When can I enroll?
+**When can I enroll?**
 
 You can enroll:
 
@@ -72,7 +70,7 @@ You must enroll again each year if you want to continue participating.
 
 Once enrolled, you can only change or cancel your contributions during the plan year if you experience an eligible event. CalHR calls this a permitting event.
 
-### What else should I know?
+**What else should I know?**
 
 - **Plan carefully:** Choose an amount based on the eligible expenses you expect to have during the year.
 - **Administrative fee:** You pay a $1 monthly fee after taxes.
@@ -94,7 +92,7 @@ Examples include:
 
 You cannot use this account to pay for health insurance premiums.
 
-### How much can I contribute?
+**How much can I contribute?**
 
 | 2027 contribution limits | Amount |
 |---|---:|
@@ -121,7 +119,7 @@ Examples include:
 
 This account does not cover medical expenses.
 
-### How much can I contribute?
+**How much can I contribute?**
 
 | 2027 contribution limits | Amount |
 |---|---:|
@@ -135,7 +133,7 @@ Your contribution limit may be lower based on your income, your spouse's income,
 
 If you earned more than $160,000 in 2026, IRS rules may limit how much you can contribute in 2027. CalHR will notify you if you need to reduce your contribution.
 
-### Learn more about reimbursement accounts
+**Learn more about reimbursement accounts**
 
 - [CalHR FlexElect Reimbursement Accounts](https://benefits.calhr.ca.gov/state-employees/general-benefits/flexelect-reimbursement-accounts/)
 - [CalHR FlexElect policy](https://hrmanual.calhr.ca.gov/Home/ManualItem/1/1407)
@@ -153,7 +151,7 @@ This program allows you to set aside money from your paycheck before taxes to pa
 
 This is not a parking subsidy. You pay for parking using your own money.
 
-### Who qualifies?
+**Who qualifies?**
 
 You can participate in this program if you meet all three requirements:
 
@@ -165,7 +163,7 @@ If you have a state-managed or department-administered parking space, you do not
 
 If you switch to one of these parking programs, you must cancel your parking reimbursement account deductions.
 
-### How does it work?
+**How does it work?**
 
 1. Choose how much money to set aside from your paycheck each month.
 2. Pay for your parking and keep your receipts.
@@ -175,11 +173,11 @@ The IRS sets a monthly contribution limit. This amount may change each year.
 
 Your enrollment continues until you request a change or cancel your participation.
 
-### How do I enroll?
+**How do I enroll?**
 
-Complete the [enrollment form](https://benefits.calhr.ca.gov/state-employees/work-resources/third-party-pre-tax-parking-reimbursement-account-program/#:~:text=Enrollment%2C%20and%20Cancellations-,Enrollment%3A,-To%20enroll%2C%20please) on CalHR's website and submit to CalHR through the Request tracking system (RTS).  
+Complete the [enrollment form](https://benefits.calhr.ca.gov/state-employees/work-resources/third-party-pre-tax-parking-reimbursement-account-program/#:~:text=Enrollment%2C%20and%20Cancellations-,Enrollment%3A,-To%20enroll%2C%20please) on CalHR's website and submit to CalHR through the Request tracking system (RTS).
 
-### Learn more
+**Learn more**
 
 - [CalHR Pretax Parking Reimbursement Account Program](https://benefits.calhr.ca.gov/state-employees/work-resources/third-party-pre-tax-parking-reimbursement-account-program/)
 - [ASIFlex – Submit claims and manage your reimbursement account](https://ca.asiflex.com/)
@@ -200,7 +198,7 @@ This program offers free, confidential support to eligible employees and their e
 
 You do not need to be experiencing a crisis to use this benefit. The program can help you manage everyday challenges at work and in your personal life.
 
-### What services are available?
+**What services are available?**
 
 - Mental health counseling and therapy.
 - Well-being coaching.
@@ -211,7 +209,7 @@ You do not need to be experiencing a crisis to use this benefit. The program can
 
 The number of free therapy sessions available to you depends on your eligibility.
 
-### How do I get started?
+**How do I get started?**
 
 Visit the [Whole You website](https://eap.calhr.ca.gov/) to create an account, explore your benefits, or connect with a provider.
 
@@ -229,7 +227,7 @@ The program supports your health and well-being at work and in your personal lif
 
 Active state employees receive unlimited access to Grokker. Wellness resources are also available to their families.
 
-### What resources are available?
+**What resources are available?**
 
 - Fitness and exercise classes.
 - Healthy eating and nutrition resources.
@@ -238,7 +236,7 @@ Active state employees receive unlimited access to Grokker. Wellness resources a
 - Financial well-being resources.
 - Wellness challenges and programs.
 
-### How do I get started?
+**How do I get started?**
 
 1. Visit the [Live Well website](https://wellness.calhr.ca.gov/).
 2. Select Validate Eligibility.
@@ -264,7 +262,7 @@ The state offers voluntary legal insurance through ARAG. You pay for this covera
 
 The plan connects you with attorneys and legal resources to help with common personal and family legal matters.
 
-### What does it cover?
+**What does it cover?**
 
 Covered services may include:
 
@@ -276,7 +274,7 @@ Covered services may include:
 
 Coverage limits and exclusions apply.
 
-### How much does it cost?
+**How much does it cost?**
 
 | Coverage | Monthly cost |
 |---|---:|
@@ -285,13 +283,13 @@ Coverage limits and exclusions apply.
 
 These amounts include administrative fees. Costs may change.
 
-### When can I enroll?
+**When can I enroll?**
 
 You can enroll within 60 days of becoming newly eligible. You can also enroll during the annual fall Open Enrollment period.
 
 Your coverage automatically renews each year. You can cancel your coverage at any time.
 
-### Learn more and enroll
+**Learn more and enroll**
 
 - [CalHR Group Legal Services Insurance](https://benefits.calhr.ca.gov/state-employees/insurance/group-legal-services/)
 - [ARAG Legal Insurance](https://www.araglegal.com/socInfo)
@@ -304,7 +302,7 @@ The state offers insurance through The Standard to eligible excluded employees.
 
 These plans help protect your financial well-being if you experience a covered illness or injury.
 
-### What coverage is available?
+**What coverage is available?**
 
 | Insurance | What it provides |
 |---|---|
@@ -312,7 +310,7 @@ These plans help protect your financial well-being if you experience a covered i
 | Accident Insurance | Provides financial support for covered accidental injuries. |
 | Critical Illness Insurance | Provides financial support if you are diagnosed with a covered serious illness. |
 
-### How much does coverage cost?
+**How much does coverage cost?**
 
 You pay for Long-Term Disability (LTD) coverage.
 
@@ -322,13 +320,13 @@ Critical Illness Insurance also covers your eligible children under age 26 at no
 
 You can add Accident and Critical Illness coverage for your spouse or domestic partner for an extra cost, subject to eligibility requirements.
 
-### What else should I know?
+**What else should I know?**
 
 To qualify for Critical Illness Insurance, you must be under age 64 and have qualifying medical insurance.
 
 Coverage limits and other eligibility requirements apply.
 
-### Learn more and enroll
+**Learn more and enroll**
 
 Visit [CalHR's Long-Term Disability, Accident, and Critical Illness Insurance webpage](https://benefits.calhr.ca.gov/state-employees/insurance/group-long-term-disability/) for eligibility, coverage, and enrollment information.
 
@@ -339,7 +337,7 @@ For questions, contact The Standard:
 
 ## Basic and supplemental life insurance
 
-### Basic life insurance
+**Basic life insurance**
 
 The state provides basic life insurance through MetLife at no cost to eligible excluded employees.
 
@@ -350,7 +348,7 @@ If you qualify, you are automatically enrolled.
 | Supervisory, confidential, and certain exempt employees | $25,000 |
 | Managerial and certain exempt employees | $50,000 |
 
-### Supplemental life insurance
+**Supplemental life insurance**
 
 You can purchase additional life insurance if you qualify for the state's basic life insurance benefit.
 
@@ -361,13 +359,13 @@ You can choose coverage in $10,000 increments, up to the lesser of:
 
 Your monthly cost depends on the coverage you select and other plan factors.
 
-### Designate a beneficiary
+**Designate a beneficiary**
 
 A beneficiary is the person you choose to receive your life insurance benefits when you die.
 
 Review your beneficiary information regularly, especially after a major life event such as marriage, divorce, or the birth of a child.
 
-### Learn more
+**Learn more**
 
 Visit [CalHR's Basic and Supplemental Life Insurance webpage](https://benefits.calhr.ca.gov/state-employees/insurance/basic-group-term-life-insurance/) for eligibility, coverage, and enrollment information.
 
@@ -379,7 +377,7 @@ The state offers voluntary pet insurance through MetLife. Pet insurance can help
 
 You choose the coverage that meets your pet's needs and your budget.
 
-### What does it cover?
+**What does it cover?**
 
 Depending on the plan you choose, coverage may include:
 
@@ -390,13 +388,13 @@ Depending on the plan you choose, coverage may include:
 
 Coverage limits and exclusions apply.
 
-### How much does it cost?
+**How much does it cost?**
 
 Your cost depends on your pet's age, breed, species, and the coverage you choose.
 
 You pay MetLife directly. Payments are not deducted from your paycheck.
 
-### When can I enroll?
+**When can I enroll?**
 
 Eligible state employees and retirees can enroll throughout the year. You do not need to wait until Open Enrollment.
 
@@ -410,13 +408,13 @@ Depending on the coverage, this may include care provided at home or in a care f
 
 Long-term care insurance is a voluntary benefit that participants pay for themselves.
 
-### Can I enroll?
+**Can I enroll?**
 
 CalPERS has temporarily stopped accepting new applications for long-term care insurance.
 
 If you already have coverage, you can continue to manage your policy through CalPERS.
 
-### Learn more
+**Learn more**
 
 Visit the [CalPERS Long-Term Care webpage](https://www.calpers.ca.gov/members/health-benefits/long-term-care) for program updates and information about existing coverage.
 
@@ -430,7 +428,7 @@ This insurance provides financial protection if you experience a covered acciden
 
 Examples of commercial transportation include airlines, trains, and buses.
 
-### Who qualifies?
+**Who qualifies?**
 
 Eligible employees may include:
 
@@ -441,7 +439,7 @@ Eligible employees may include:
 
 Appointment and work schedule requirements also apply.
 
-### What does it cover?
+**What does it cover?**
 
 The plan provides financial benefits for covered accidental death or certain serious injuries that occur during qualifying business travel.
 
@@ -449,7 +447,7 @@ The amount paid depends on the type of covered loss.
 
 This is not general travel insurance. It only applies to qualifying travel and covered accidents.
 
-### How do I enroll?
+**How do I enroll?**
 
 If you qualify, you are automatically enrolled. You do not need to complete an enrollment form.
 
@@ -469,7 +467,7 @@ Thrive Together is the state's Employee Engagement Program, led by CalHR in part
 
 The program helps create a work environment where employees feel valued, connected, and supported.
 
-### What does the program offer?
+**What does the program offer?**
 
 The program supports statewide activities and resources that help employees:
 
@@ -481,7 +479,7 @@ The program supports statewide activities and resources that help employees:
 
 Statewide initiatives include Public Service Recognition Week and Californians Serving California.
 
-### Employee engagement at ODI
+**Employee engagement at ODI**
 
 ODI offers employee engagement activities that support three goals:
 
@@ -510,7 +508,7 @@ Visit [CalHR's Employee Engagement Program webpage](https://benefits.calhr.ca.go
 
 Your Impact is the state's Merit Award Program. It recognizes employees for their ideas, achievements, dedication, and contributions to public service.
 
-### What awards are available?
+**What awards are available?**
 
 | Award or program | What it recognizes |
 |---|---|
@@ -524,7 +522,7 @@ Your Impact is the state's Merit Award Program. It recognizes employees for thei
 
 Eligibility and nomination requirements vary by award. Some programs are optional for state departments.
 
-### Learn more
+**Learn more**
 
 Visit [CalHR's Merit Award Program webpage](https://benefits.calhr.ca.gov/state-employees/engagement-resources/merit-award-program/) to learn about statewide awards and eligibility requirements.
 
@@ -551,7 +549,7 @@ You can learn more by reaching out to the ODI Talent Team or visiting ODI Employ
 
 Your job classification and employee designation determine whether you are represented by a union or excluded from collective bargaining.
 
-### Represented employees
+**Represented employees**
 
 Most rank-and-file civil service employees belong to a bargaining unit.
 
@@ -566,7 +564,7 @@ Learn more:
 - [SEIU Local 1000](https://www.seiu1000.org/)
 - [CalHR bargaining units and contracts](https://www.calhr.ca.gov/about-calhr/divisions-programs/labor-relations/bargaining-contracts/)
 
-### Excluded employees
+**Excluded employees**
 
 Excluded employees generally include managers, supervisors, confidential employees, and certain exempt employees.
 
