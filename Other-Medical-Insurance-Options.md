@@ -1,4 +1,4 @@
-### Table of Contents
+Table of Contents
 * [Health and dental cash options](#health-and-dental-cash-options)
 * [CoBen Cash Option – Excluded employees](#coben-cash-option--excluded-employees)
 * [FlexElect Cash Option – Bargaining Unit 1 employees](#flexelect-cash-option--bargaining-unit-1-employees)
