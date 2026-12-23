@@ -1,60 +1,139 @@
-Table of Contents
-* [Vacation Leave](#vacation-leave)
-* [Sick Leave](#sick-leave)
-* [Annual Leave](#annual-leave)
-* [Additional Leave](#additional-leave-days)
+**Vacation and leave**
 
-Upon hire, most employees may elect to enroll in either the Annual Leave Program or Vacation/Sick Leave Program. 
+Most employees can choose between the Vacation and Sick Leave Program or the Annual Leave Program when they join state service.
 
-Employees in Bargaining Unit (BU) 1 can only switch to annual leave during open enrollments, which occurs each April.
+**Table of contents**
 
-Employees that are Excluded from a BU can enroll in Annual Leave anytime.
+- [Leave program options](#leave-program-options)
+- [Enrollment and changes](#enrollment-and-changes)
+- [Vacation leave](#vacation-leave)
+- [Sick leave](#sick-leave)
+- [Annual leave](#annual-leave)
+- [Leave accumulation limits](#leave-accumulation-limits)
+- [Additional leave](#additional-leave)
+- [Extended and protected leave](#extended-and-protected-leave)
 
-For both groups, once an employee enrolls in annual leave, they cannot change to vacation/sick for 24 months following their last date of election.
+## Leave program options
 
-## Vacation Leave
-On the first day of the monthly pay period following the completion of six months qualifying pay periods, each eligible employee who is working full time shall be allowed 42 hours of credit for vacation with pay. Thereafter, for each additional qualifying pay period the employee shall receive credit for vacation with pay in accordance with the following schedules
+| | Vacation and sick leave | Annual leave |
+|---|---|---|
+| Leave balances | Separate balances | One flexible balance |
+| Waiting period | Yes | No |
+| Personal time off | Vacation leave | Annual leave |
+| Illness and medical appointments | Sick leave | Annual leave |
+| Payout when leaving state service | Vacation only | Annual leave |
+| Enhanced disability benefits (ENDI) | No | Available to eligible employees |
 
-### Accumulation Limit/Rollover
-Employees cannot carry over more than 80 days/640 hours into the next FY
+## Enrollment and changes
 
-Accrual for Civil Service Employees (in a BU) | Accrual for Exempt & Excluded Employees
------------- | -------------
-1 month to 3 years of service: 7 hours/month  | 1 month to 3 years of service: 7 hours/month
-37 months to 10 years of service: 10 hours/month  | 37 months to 10 years of service: 11 hours/month
-121 months to 15 years of service: 12 hours/month | 121 months to 15 years of service: 13 hours/month
-181 months to 20 years of service: 13 hours/month | 181 months to 20 years of service: 14 hours/month
-241 months - 25 years: 14 hours/month  | 241 months - 25 years: 15 hours/month
-301 months and over - 16 hours/month | 302 months and over - 16 hours/month
+- **Bargaining Unit 1:** You can change programs during Open Enrollment, April 1 through April 30 each year. Changes take effect in the June pay period.
+- **Eligible excluded employees:** You can change programs after staying in your current program for at least 24 months.
 
-## Sick Leave
-All full time employees are granted 8 hours of sick leave per month. 
-Sick leave can be used for the diagnosis, care, or treatment of an existing health condition of, or preventive care for, an employee or an employee's family member and when an employee is a victim of domestic violence, sexual assault, or stalking 
+When you switch programs, your vacation or annual leave balance transfers to your new program. You keep any existing sick leave.
 
-### Accumulation Limit/Rollover
-Sick Leave can be accumulated without limit
+Leave eligibility for exempt appointees may vary. 
 
-## Annual Leave
-Annual Leave can be used to meet an employee's need for paid time off for any management-approved absence that is covered by sick leave or vacation.  The advantages of annual leave are: (1) more discretionary leave each year (in lieu of sick leave), (2) annual leave has cash value upon retirement or separation from state service, (3) greater disability benefits in the event of a serious non-work-related injury or illness covered under Non-Industrial Disability Insurance by providing the option of replacing up to 100% of income by supplementation (4) there is not a six month waiting period - as soon as you accumulate hours, you can use them. 
+## Vacation leave
 
-### Accumulation Limit/Rollover
-Employees cannot carry over more than 80 days/640 hours into the next FY
+Vacation leave provides paid time off for vacations, personal activities, and other approved absences.
 
-Accrual for Civil Service Employees| Accrual for Exempt & CEA Employees
------------- | -------------
-1 month to 3 years of service: 11 hours/month annual leave accrual | 1 month to 10 years of service: 15 hours/month annual leave accrual
-37 months to 10 years of service: 14 hours/month annual leave accrual | 121 months to 15 years of service: 17 hours/month annual leave accrual
-121 months to 15 years of service: 16 hours/month annual leave accrual | 181 months to 20 years of service: 18 hours/month annual leave accrual
-181 months to 20 years of service: 17 hours/month annual leave accrual | 241 months to 25 years of service: 19 hours/month annual leave accrual
-241 months of service and over: 18 hours/month annual leave accrual | 301 months of service and over: 20 hours/month annual leave accrual
+New, eligible full-time employees receive 42 hours of vacation after completing six qualifying monthly pay periods. After that, employees earn vacation each qualifying pay period.
 
-## Additional Leave Days
-In addition to Annual-Vacation-Sick Leave we have the following days off. All leave request must be approved by an employee's supervisor before it can be taken.
+**Monthly vacation accrual**
 
-Leave Type | Description  | No. of Days Off
------------- | -------------  | ------------- 
-Professional Development Day (PDD) | We are granted two days each FY to use for career advancement; activities such as professional association activities, professional and/or personal development seminars, etc. These days are to enhance and promote both professional and personal growth and goals. These activities are at the employee's expense; therefore, the choice of activity is at the employee's discretion. | 2 
-Personal Holiday | Each FY employees are granted one personal holiday day, which is defined as a day off credited to employees upon completion of six months of their initial probationary period in state service. | 1
-Bereavement Leave | Employees are entitled to 3 days of bereavement leave, with pay, for the death of person related by blood, adoption, marriage or any person residing in the immediate household of the employee at the time of death.  Bereavement leave shall not exceed three days for any one occurrence.  However, if the death occurs outside this state, a request for two additional days of bereavement leave shall be granted, at the option of the employee, as either without pay or as a charge against any accrued sick leave credit.  If additional bereavement leave is necessary, the employee may use accrued vacation, compensating time off, or take an authorized leave without pay, subject to the approval of the appointing power. | 3
-Jury Duty | It is the policy of the state to provide compensation to eligible employees when summoned to report for jury duty. State employees who receive regular compensation while serving on jury duty are not entitled to juror pay.  An exception to receiving juror pay is if the employee elects to use vacations, annual leave, or compensating time off during the period of jury duty.  However, the employee may keep any payment they receive from the court for mileage, parking, meals, or other out of pocket expenses which the courts pays. | until no longer required to sit on Jury
-Mentoring Leave - Excluded employees only | Excluded employees may receive up to 40 hours of paid mentoring leave per calendar year to participate in mentoring activities once they have used an equal amount of their personal time for this activity. Mentoring leave may only be used by an employee to mentor. Mentoring activities include structured, one-to-one relationships which are focused on the needs of at-risk children or youth (Grades K-12) organized through a bonafide mentoring organization. To be eligible for mentoring leave, employees must 1) have a permanent full-time, permanent part-time, or permanent-intermittent appointment;  2) have successfully completed the probationary period for their current position; and 3) have committed to mentor a child or youth through a bonafide mentoring organization for a minimum of one school year. | up to 5 days
+| Years of state service | Bargaining Unit 1 | Eligible excluded employees |
+|---|---:|---:|
+| 7 months to 3 years | 7 hours | 7 hours |
+| Over 3 to 10 years | 10 hours | 11 hours |
+| Over 10 to 15 years | 12 hours | 13 hours |
+| Over 15 to 20 years | 13 hours | 14 hours |
+| Over 20 to 25 years | 14 hours | 15 hours |
+| Over 25 years | 14 hours | 16 hours |
+
+Unused vacation is generally paid out when you retire or leave state service.
+
+[CalHR Vacation Leave Policy](https://hrmanual.calhr.ca.gov/Home/ManualItem/1/2103)
+
+## Sick leave
+
+Eligible full-time employees enrolled in the Vacation and Sick Leave Program earn eight hours of sick leave each qualifying monthly pay period.
+
+Sick leave can be used for illness, medical appointments, preventive care, caring for eligible family members, and other qualifying reasons.
+
+There is no limit to how much sick leave you can save. Unused sick leave may count toward CalPERS retirement service credit if you qualify.
+
+[CalHR Sick Leave Policy](https://hrmanual.calhr.ca.gov/Home/ManualItem/1/2105)
+
+## Annual leave
+
+Annual leave combines vacation and sick leave into one flexible leave balance.
+
+Benefits include:
+
+- No six-month waiting period.
+- Flexibility to use leave for personal or medical needs.
+- Payment for unused annual leave when you retire or leave state service.
+- Enhanced disability benefits (ENDI) for eligible employees.
+
+**Monthly annual leave accrual**
+
+| Years of state service | Bargaining Unit 1 | Eligible excluded employees |
+|---|---:|---:|
+| 1 month to 3 years | 11 hours | 15 hours |
+| Over 3 to 10 years | 14 hours | 15 hours |
+| Over 10 to 15 years | 16 hours | 17 hours |
+| Over 15 to 20 years | 17 hours | 18 hours |
+| Over 20 to 25 years | 18 hours | 19 hours |
+| Over 25 years | 18 hours | 20 hours |
+
+[CalHR Annual Leave Policy](https://hrmanual.calhr.ca.gov/Home/ManualItem/1/2102)
+
+## Leave accumulation limits
+
+Vacation and annual leave have a standard accumulation limit of 640 hours.
+
+Through June 30, 2027, Bargaining Unit 1 and applicable excluded employees have a temporary limit of 760 hours.
+
+Carryover limits and temporary extensions can change depending on bargaining unit contracts, so check your [bargaining unit contract (MOU)](https://www.calhr.ca.gov/about-calhr/divisions-programs/labor-relations/bargaining-contracts/) for the current limit.
+
+Employees who exceed their limit may need to develop a leave reduction plan with their supervisor.
+
+Sick leave has no accumulation limit.
+
+## Additional leave
+
+Eligible employees may receive the following benefits in addition to their regular leave.
+
+| Leave type | Amount | Description |
+|---|---|---|
+| Professional Development Days (PDDs) | 2 days per fiscal year | Time for professional or personal development. Unused days expire June 30. |
+| Personal holiday | 1 day per fiscal year | Paid time off on a day of your choice. Initial eligibility requirements apply. |
+| Personal Leave Program (PLP 2025) | 5 hours per month | Additional leave in exchange for a 3% pay reduction for BU 1 and applicable excluded employees through June 30, 2027. |
+| Bereavement leave | Up to 5 days | Time off following a qualifying death. Paid leave depends on your employee designation and applicable agreement. |
+| Jury duty | As required | Paid time off for eligible employees serving on jury duty. |
+| Reproductive loss leave | Up to 5 days per qualifying event | Protected leave following a reproductive loss. Paid leave credits may be used. |
+| State holidays | Varies by year | Paid holidays for eligible employees. |
+
+View the [CalHR state holiday schedule](https://www.calhr.ca.gov/about-calhr/divisions-programs/personnel-management/leave-benefits/state-holidays/).
+
+## Extended and protected leave
+
+Employees may qualify for additional time away from work under the following programs:
+
+- Family and Medical Leave Act (FMLA)
+- California Family Rights Act (CFRA)
+- Pregnancy Disability Leave (PDL)
+- Military leave
+
+Each program has its own eligibility, pay, and job protection rules. Contact CalHR for assistance.
+
+## Requesting time off
+
+Please see the Taking Leave process on the ODI intranet page.
+
+## Additional resources
+
+- [CalHR Leave Benefits](https://www.calhr.ca.gov/about-calhr/divisions-programs/personnel-management/leave-benefits/)
+- [CalHR Bargaining Unit Contracts](https://www.calhr.ca.gov/about-calhr/divisions-programs/labor-relations/bargaining-contracts/)
+
+Contact CalHR with questions about your leave benefits.
