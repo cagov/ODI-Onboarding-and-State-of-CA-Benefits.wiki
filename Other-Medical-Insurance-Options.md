@@ -1,42 +1,85 @@
 ### Table of Contents
-* [CoBen Cash Option - Excluded employees](#coBen-cash-option---excluded-employees-only)
-* [Cash Option Non-CoBen - Civil Service](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Other-Medical-Insurance-Options#cash-option-non-coben-flexelect---civil-service-bu-1)
+* [Health and dental cash options](#health-and-dental-cash-options)
+* [CoBen Cash Option – Excluded employees](#coben-cash-option--excluded-employees)
+* [FlexElect Cash Option – Bargaining Unit 1 employees](#flexelect-cash-option--bargaining-unit-1-employees)
 
-# Medical Insurance Cash Options
-Employees may receive cash in lieu of state-sponsored medical insurance if they have other qualifying medical coverage through a spouse, domestic partner, parent or other source. These options provides a benefit allowance, rather than specific contribution amounts for health and dental benefits. 
+# Resources
+- [HR - Transactions Request](https://eservices.calhr.ca.gov/enterprisehrblazorpublic/public/quickforms/form/a0ec8bb3) - ask a CalHR representative about your benefits, payroll or enrollment through CalHR's Request Tracking System (RTS)
+  - [Track your request](https://eservices.calhr.ca.gov/enterprisehrblazorpublic/public/processtracking/requestsearch)
+- [CoBen and FlexElect Bookshelf](https://benefits.calhr.ca.gov/open-enrollment/virtual-library/coben-flex-accounts-bookshelf/) - 2027 CoBen Handbook, FlexElect Handbook and Cash Options flyer
 
-## CoBen Cash Option - Excluded employees only 
-Excluded employees may receive cash in lieu of state-sponsored **health insurance** if they have other qualifying medical coverage through a spouse, domestic partner, parent or other source.<br>
+# Health and dental cash options
 
-|Plan Options|Payment amount per month|
-| :---         |     :---      | 
-|**Option 1:** if you decline both the state-sponsored health and dental plans| $155|
-|**Option 2:** if you decline only the state-sponsored health plan |$30|
- 
-**Things to note about the CoBen Cash option:**<br>
-- Must enroll within 60 days of hire date
-- There is a 3 year commitment when you decline option 1. This means, if you enroll in the cash option in lieu of dental benefits, you may not re-enroll in a state-sponsored dental plan for three "plan years." (Plan years run from January 1 through December 31.)
-- You will not receive any CoBen Cash if you decline dental coverage only.
-- Payments are included with your regular paycheck and are subject to the same payroll taxes (federal, state, and Social Security) as your regular salary.
+## What is a cash option?
+If you already have health or dental coverage through a spouse, domestic partner, or parent, you may not need the state's coverage. You may be able to receive extra money in your monthly paycheck instead.
 
-Learn more about the [CoBen Cash Option here](https://www.calhr.ca.gov/employees/Pages/cash-options-coben.aspx)
+## Who qualifies?
+You must be eligible for state benefits and have other qualifying group coverage.
 
-## Cash Option Non-CoBen (FlexElect) - Civil Service BU 1##
-Civil Service employees who are part of bargaining unit 1, may receive cash in lieu of state-sponsored health and/or dental benefits insurance if they have other qualifying medical and/or dental coverage through a spouse, domestic partner, parent or other source.
+Coverage you buy on your own, such as through Covered California, does not qualify. Other eligibility rules may apply.
 
-Cash option benefits are provided under the FlexElect program. Depending on which cash option you enroll in, you'll receive the following:
+## Which cash option is available to me?
+The state offers two cash options. Your bargaining unit or employee designation determines which option you qualify for.
 
-|Plan Options|Payment amount per month|
-| :---         |     :---      | 
-|**option 1:** if you decline the state-sponsored health plan| $128|
-|**option 2:**: if you decline the state-sponsored dental benefits|$12|
-|**option 3**: if you decline both the state-sponsored health and dental plans|$140|
+- **CoBen Cash Option:** Available to excluded employees, such as managers, supervisors, and confidential employees, and employees in certain bargaining units.
+- **FlexElect Cash Option (Non-CoBen):** Available to employees in other bargaining units, including Bargaining Unit 1, which covers most ODI civil service staff.
 
-**Things to note about the Non-CoBen Cash option:**<br>
-- Must enroll within 60 days of hire date
-- There is a 3 year commitment when you decline option 1. This means, if you enroll in the cash option in lieu of dental benefits, you may not re-enroll in a state-sponsored dental plan for three "plan years." (Plan years run from January 1 through December 31.)
-- Payments are included with your regular paycheck and are subject to the same payroll taxes (federal, state, and Social Security) as your regular salary.
+Not sure which option you qualify for? Submit an HR - Transactions Request through CalHR's Request Tracking System (RTS) (see Resources), and a CalHR representative will help you.
 
-To see what cash options exist for other bargaining units visit the [CalHR Non-Coben Cash Plan](https://www.calhr.ca.gov/employees/Pages/cash-options-non-coben.aspx) page
+## How much can I receive?
+| Coverage you decline | CoBen | FlexElect |
+| :--- | :--- | :--- |
+| Health and dental | $155/month | $140/month |
+| Health only | $130/month | $128/month |
+| Dental only | Not available | $12/month |
 
-Learn more about the [Non-Coben Cash Option here](https://www.calhr.ca.gov/employees/Pages/cash-options-non-coben.aspx)
+Cash option payments are taxable and do not count toward your retirement benefits.
+
+You cannot receive cash instead of vision coverage.
+
+# CoBen Cash Option – Excluded employees
+If you are an excluded employee, such as a manager, supervisor, or confidential employee, you may qualify for the CoBen Cash Option. You must have qualifying group health coverage through another source, such as a spouse, domestic partner, or parent.
+
+## How much can I receive?
+| Coverage you decline | Monthly payment |
+| :--- | :--- |
+| Health and dental | $155 |
+| Health only | $130 |
+
+You cannot receive cash for declining dental coverage alone.
+
+## What else should I know?
+- **Enrollment:** You have 60 days from your hire date, if newly eligible, to enroll. You can also enroll during Open Enrollment or within 60 days of an event that makes you eligible.
+- **Plan year:** The plan year runs from January 1 through December 31. Your enrollment automatically renews each year.
+- **Making changes:** You can change or cancel your enrollment during Open Enrollment or after a qualifying event, such as marriage, birth of a child, or loss of other coverage.
+- **Taxes:** Your cash payment is part of your regular paycheck. It is taxable income and appears on your W-2.
+- **Retirement:** Cash payments do not count toward your retirement compensation.
+
+## How do I enroll?
+Submit an [HR - Transactions Request](https://eservices.calhr.ca.gov/enterprisehrblazorpublic/public/quickforms/form/a0ec8bb3) through CalHR's Request Tracking System (RTS). A CalHR representative will help you complete the Consolidated Benefits Cash Enrollment Election form (STD. 702).
+
+Learn more about the [CoBen Cash Option on CalHR's website](https://benefits.calhr.ca.gov/state-employees/general-benefits/cash-option-coben/).
+
+# FlexElect Cash Option – Bargaining Unit 1 employees
+If you are a Bargaining Unit 1 employee, you may qualify for the FlexElect Cash Option. You must have other qualifying group coverage for the health or dental benefits you choose to decline.
+
+## How much can I receive?
+| Coverage you decline | Monthly payment |
+| :--- | :--- |
+| Health and dental | $140 |
+| Health only | $128 |
+| Dental only | $12 |
+
+There is a $1 monthly administrative fee to participate in this program.
+
+## What else should I know?
+- **Enrollment:** You have 60 days from your hire date, if newly eligible, to enroll. You can also enroll during Open Enrollment or within 60 days of an event that makes you eligible.
+- **Plan year:** The plan year runs from January 1 through December 31. Your enrollment automatically renews each year, unless you are a permanent intermittent employee.
+- **Making changes:** You can change or cancel your enrollment during Open Enrollment or after a qualifying event, such as marriage, birth of a child, or loss of other coverage.
+- **Taxes:** Your cash payment is part of your regular paycheck. It is taxable income and appears on your W-2.
+- **Retirement:** Cash payments do not count toward your retirement compensation.
+
+## How do I enroll?
+Submit an [HR - Transactions Request](https://eservices.calhr.ca.gov/enterprisehrblazorpublic/public/quickforms/form/a0ec8bb3) through CalHR's Request Tracking System (RTS). A CalHR representative will help you complete the Cash Option Enrollment Authorization form (STD. 701C).
+
+Learn more about the [FlexElect Cash Option on CalHR's website](https://benefits.calhr.ca.gov/state-employees/general-benefits/cash-option-non-coben/).
