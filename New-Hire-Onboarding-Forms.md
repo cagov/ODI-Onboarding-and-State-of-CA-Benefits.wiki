@@ -1,64 +1,83 @@
-Once hired by the State of CA, the following forms must be completed and sent to CalHR. 
+Review and complete the forms that apply to you. Your assigned CalHR Personnel Specialist will help you complete your employment documents and enroll in benefits.
 
-Please complete these forms, prior to your first day, and have ready to submit to our ODI's HR Specialist. Make sure to password protect each document before emailing them and call to inform them of the password (do not send a separate email with the password).
+Follow the secure submission instructions in your CalHR welcome email. Some forms will be provided directly by CalHR or the Talent Team.
 
-Some of these forms are for certain individuals to complete. View the [State Definitions](https://github.com/cagov/odi-talent-and-operations/wiki/State-Definitions) page to read about Exempt, Excluded and Bargaining Unit employees
+# New state employees
 
-[Current State employees onboarding to ODI](#current-state-employees-onboarding-to-ODI)
+## Required onboarding forms
 
-| Form | Description | 
-| :--- |  :---       |   
-| [I-9](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/blob/cd41cd2014204410758757ee1255a8c13756ef84/I-9%20form.pdf)   | This document is to verify your eligibility to work in the U.S. Review page 2 of the form or [I-9 form guidance](https://www.uscis.gov/i-9-central/form-i-9-acceptable-documents) for information about acceptable documents. | 
-| [State employee race/ethnicity Questionnaire](https://www.calhr.ca.gov/Documents/calhr-1070.pdf) | Questions ask your Gender and Race/Ethnicity. There is a section where you can select not to disclose that information. The purpose of this form is for HR to monitor and evaluate the provision of equal employment opportunity and non-discriminatory practices. | 
-| [Employee Action Request (EAR)](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/blob/main/Employee%20Action%20Request%20(W4).pdf) | Equivalent to Federal W4 for withholding state and federal taxes |
-| [Annual/Sick/Vacation Leave Election](https://www.calhr.ca.gov/Documents/calhr-875.pdf) | Choose whether you want to lump vacation and sick leave together (annual leave). You will begin accruing all leave as soon as you start, however you can not use your accrued Annual or Vacation leave until you've been onboard 6 months. You can use your sick leave as soon as you begin accruing it. <br />**If form not submitted within 3 days, employee automatically enrolled in Vacation/Sick Leave** <br />[Read more about Leave](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Employee-Leave) | 
-| [Emergency Contacts](https://drive.google.com/file/d/11Hm3NkN79bCS6gzLtmLRdUF7efYFxOsM/view?usp=share_link)  | Enter two people you would like us to contact in the event there is an emergency related to you | 
-| [Oath of Office - Civil Service](https://github.com/cagov/odi-talent-and-operations/blob/main/Oath%20of%20Office.pdf)   | To be completed by Civil Service (including CEA appointments). This document will be read to HR during orientation and signed and submitted after read. Must show form(s) of identification: social security & ID or Passport.  | 
-| [Oath of Office - Exempt](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/blob/main/Oath%20of%20Office%20-%20Exempt.docx)   | To be completed by Exempt Appointees. This document will be read during the ODI scheduled Oath Ceremony which will be video recorded. Document will then be sent to HR along with a copy of two form(s) of employee's identification: social security & ID or Passport.  | 
-| [Reciprocal Self-Certification](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/blob/main/Reciprocal%20Self-Certification.PDF)    | Used to gather info regarding your current membership to other qualifying retirement systems in the state of CA.  If you've never worked for the state, then just fill in section 1 and sign in section 3 | 
-| [Direct Deposit](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/STD699.pdf) | To designate where your monthly salary should go. Once form submitted to HR, it will take up to 3 pay periods to take affect. Employees will receive paper checks mailed to them until it is processed. <br />**save your first paystub as you will need the warrant # on it to access your electronic paystubs moving forward** | 
-| [Health Benefits Enrollment Plan - HBD-12](https://www.calpers.ca.gov/docs/forms-publications/health-benefits-enrollment-form.pdf) | Health Insurance Enrollment form. Links and useful info to help guide you through the State Insurance options can be found in the [Health Insurance](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Health-Insurance) section of the wiki. <br />**If requesting insurance for your spouse, include copy of marriage certificate and another document that show both names which could be an insurance bill, utility bill, and If requesting insurance for your children, include a copy of their birth certificates**  | 
-| [Dental Plan Enrollment Authorization](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std692.pdf) | Can only enroll in Dental Insurance if you are enrolled in health insurance. <br />Links and useful info to help guide you through the State Insurance options can be found in the [Dental & Vision Insurance](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Dental-&-Vision-Insurance) section of the wiki  | 
-| [Vision Insurance Enrollment](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std700.pdf)   | Everyone receives basic vision care via the state. This form is to request additional vision insurance. If you do not want additional insurance you still have to fill in Part B and select "I do not wish to enroll into the Premier Vision Plan", and return to HR. <br />Links and useful info to help guide you through the State Insurance options can be found in the [Dental & Vision Insurance](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Dental-&-Vision-Insurance) section of the wiki  | 
-| [Dependent Eligibility Verification Checklist](https://www.calhr.ca.gov/Documents/calhr-781.pdf)  | Must complete this form is adding dependents to your medical insurance |
-| [CoBen - Excluded employees only (optional)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std702.pdf)  | Complete this if you receive health insurance through another source, like your spouse, and do not wish to enroll in the insurance plans covered by the state.  Must be enrolled in another health plan in order to qualify. Only Excluded employees and employees in Bargaining Units (BU) 2, 7, 8, 16, 17, 18, and 19 qualify for this. There is another form for employees in BU 1 (category ODI employees fall into) | 
-|[FlexElect Reimbursement Account (optional)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std701R.pdf) | If you would would like to set aside money and be reimbursed for medical and/or dependent care expenses fill out this form. Learn more about the [FlexElect Program](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Other-State-Benefits#flexelect-program)  |
-| [Cash Option Non Co-Ben (optional)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std701C.pdf) | Complete this if you receive health insurance through another source, like your spouse, and do not wish to enroll in the insurance plans covered by the state.  Must be enrolled in another health plan in order to qualify). Only employees in BUs 1, 3, 4, 5, 6, 9, 10, 11, 12, 13, 14, 15, 20, and 21 are eligible for this option |
-| [Military Service Declaration](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/blob/main/Military%20Service%20Declaration.pdf) | Some military service qualifies State employees for certain benefits during their careers with the State of California. In order for us to determine if a new employee will qualify for any benefits, please complete this form |
-| [Long Term Disability Insurance - Excluded employees only](https://www.standard.com/mybenefits/california/) | LTD is a voluntary insurance plan that is available to eligible excluded (non-civil service) state employees only. This benefit replaces a portion of your income in the event you cannot work for six months or more due to a covered illness or injury. | 
-| [Pre-retirement Lump Sum Beneficiary Designation](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/blob/main/Pre-Retirement%20Beneficiary%20Designation.PDF) | This is to designate who you would like to collect your retirement fund in the event that you are not able to collect it. Selecting "Secondary Beneficiaries" is optional. Note: as a first-time state employee you are automatically enrolled in the Alternate Retirement Program (ARP) during your first two years of employment  | 
-| [Designation of Person(s) Authorized to Receive Warrants](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/blob/main/Designation%20of%20Person(s)%20Authorized%20to%20Receive%20Warrants.pdf) | This is to designate who you would like to collect any outstanding pay due to you in the event that you are not able to collect it. | 
-| [State-Appointee Election (optional)](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/blob/main/State-appointee%20Election%20-%20Optional%20CalPERS%20Membership.pdf) | For Exempt employees only. Exempt employees are automatically enrolled into CalPeRS, however they must return this form in order to stay enrolled or elect out of this program. Employees who opt out of this program are not eligible to receive health insurance benefits or a pension upon retirement. <br /> Leave the following sections blank: "My present term will expire on", "Agency Contact", "Agency Telephone" |
-| [Savings Plus (optional)](https://www.savingsplusnow.com/iApp/tcm/savingsplusnow/enroll/index.jsp) | State benefit that allows you to contribute to both a 401(k) and 457b plan to enhance your retirement savings. These elections are deducted from your payroll contributions. The program allows you to contribute on both a pre-tax basis which reduces your current taxable income or on an after-tax (Roth) basis in which case you receive payments tax fee, as long as you meet certain requirements. More info can be found in the [State Retirement](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Retirement) section of the wiki. |
-| [Self-Identify Disabilities (optional)](https://eservices.calhr.ca.gov/survey)  | The California Department of Human Resources requires departments to provide employees the opportunity to self identify any disabilities. The survey is confidential and your response is voluntary, but it is encouraged that you complete it so that the State has complete and accurate information on the representation of employees with disabilities. |
+| Form | Description | Due date |
+|---|---|---|
+| [Employment Eligibility Verification (I-9)](https://www.uscis.gov/i-9) | Verifies your identity and authorization to work in the United States. Bring your chosen acceptable documents for HR to verify. | First day |
+| [Emergency Information/Physician Designation (CalHR 157)](https://drive.google.com/file/d/11Hm3NkN79bCS6gzLtmLRdUF7efYFxOsM/view) | Provides emergency contact and physician information. Provided by CalHR. | First day |
+| [Oath of Allegiance (STD. 689)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std689.pdf) | Complete the applicable oath or declaration with HR. | Before beginning duties |
+| [Employee Action Request (STD. 686)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std686.pdf) | Provides your personal information and federal and state tax withholding elections. | First day |
+| [State Employee Race/Ethnicity Questionnaire (CalHR 1070)](https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/05/calhr-1070.pdf) | Collects demographic information for statistical purposes. Disclosure is voluntary. | First day, voluntary |
+| [Annual Leave/Sick Leave and Vacation Election (CalHR 875)](https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/05/calhr-875.pdf) | Choose your leave program. If you do not make an election, you will be enrolled in vacation and sick leave. | First week |
+| [State Fund Guide to Workers' Compensation](https://www.statefundca.com/siteassets/all-forms/13546.pdf) | Review your workers' compensation rights and acknowledge receipt. Provided by CalHR. | First week |
+| [Designation of Person(s) Authorized to Receive Warrants (STD. 243)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std243.pdf) | Designate who will receive outstanding state pay in the event of your death. | First week |
+| [CalPERS Pre-Retirement Lump Sum Beneficiary Designation](https://www.calpers.ca.gov/documents/pre-retirement-lump-sum-beneficiary-designation/download) | Designate who will receive eligible CalPERS lump-sum death benefits. | First week |
+| [Military Service Information (CalHR 190)](https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/05/calhr-190.pdf) | Identifies prior military service that may qualify you for additional benefits. | First week |
+| CalPERS Reciprocal Self-Certification | Identifies prior membership in other California public retirement systems. Provided by CalHR. | First week |
+| CalPERS Receipt of Retirement Information Acknowledgment | Acknowledge receipt of applicable retirement information. Provided by CalHR. | First week |
+| Departmental policy review | Review and acknowledge applicable ODI policies through KnowB4. | First week |
 
-### Current State Employees Onboarding to ODI
-If you are already a state employee or joining ODI as a student assistant you do not need to complete all HR onboarding documentation.
+## Benefits enrollment forms
 
-If you a current state employee joining ODI and 
-1. are staying in the same class (i.e. rank and file to rank and file or supervisory to supervisory), then you only need to complete the following forms:
-- Employee Action Request (EAR)
-- Emergency Information
-- Designation of Person(s) Authorized to receive warrants (optional - only if want to make a change)
-- State-Appointee Election (only if hired as exempt employee)<br>
-2. are not staying in the same class (i.e. moving from rank and file to supervisory or supervisory to managerial), then you only need to complete the following forms:
-- Employee Action Request (EAR)
-- Emergency Information
-- Annual/Vacation/Sick Leave Election
-- CoBen (optional)
-- Long Term Disability Insurance (optional)
-- Designation of Person(s) Authorized to receive warrants (optional - only if want to make a change)
-- State-Appointee Election (only if hired as exempt employee)<br>
+Complete the forms for the benefits you wish to enroll in. Review the [Health Insurance](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Health-Insurance), [Dental & Vision Insurance](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Dental-&-Vision-Insurance), [Other Medical Insurance Options](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Other-Medical-Insurance-Options), and [Other State Benefits](https://github.com/cagov/ODI-Onboarding-and-State-of-CA-Benefits/wiki/Other-State-Benefits) pages for coverage, costs, and eligibility information.
 
-If you are a student assistant then you only need to complete the following forms:
+You generally have 60 calendar days from your benefit eligibility date to enroll.
 
-- Oath of Office (in person with HR)
-- I-9 
-- State employee race/ethnicity Questionnaire
-- Employee Action Request (EAR)
-- Annual/Sick/Vacation Leave Election
-- Emergency Contacts
-- Reciprocal Self-Certification
-- Direct Deposit
-- Designation of Person(s) Authorized to Receive Warrants
-- Self-Identify Disabilities (optional)
+| Form | Description | Due date |
+|---|---|---|
+| [Health Benefit Plan Enrollment (HBD-12)](https://www.calpers.ca.gov/documents/health-benefits-enrollment-form/download) | Enroll in health insurance. | Within 60 days |
+| [Dental Plan Enrollment Authorization (STD. 692)](https://eservices.calhr.ca.gov/BenefitsCalculatorExternal/) | Enroll in dental insurance. Use the Benefits Calculator to generate your enrollment form. | Within 60 days |
+| [Vision Plan Enrollment Authorization (STD. 700)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std700.pdf) | Purchase additional Premier Vision coverage. Basic vision coverage is automatic for eligible employees. | Within 60 days |
+| [Dependent Eligibility Verification (CalHR 781)](https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/05/calhr-781.pdf) | Verify eligible dependents and provide supporting documents when enrolling them. | Within 60 days, if applicable |
+| [CoBen Cash Option (STD. 702)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std702.pdf) | Receive cash instead of state health coverage, or both health and dental coverage. Available to eligible CoBen employees with other qualifying coverage. | Within 60 days |
+| [FlexElect Cash Option (STD. 701C)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std701C.pdf) | Receive cash instead of health coverage, dental coverage, or both. Available to eligible represented employees with other qualifying coverage. | Within 60 days |
+| [FlexElect Reimbursement Account (STD. 701R)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std701R.pdf) | Set aside money before taxes for eligible medical or dependent care expenses. | Within 60 days |
+| [Group Legal Services Insurance](https://benefits.calhr.ca.gov/state-employees/insurance/group-legal-services/) | Purchase legal insurance through ARAG. | Within 60 days |
+
+## Additional forms and optional benefits
+
+| Form or benefit | Description | Due date |
+|---|---|---|
+| [Request for Nondisclosure of Employee Home Address (STD. 677)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std677.pdf) | Request restrictions on the release of your home address. | First week, optional |
+| Oath of Office – Exempt appointees | Complete during your scheduled oath ceremony, as directed by the Talent Team. | Before beginning duties |
+| [State-Appointee Election](https://www.calpers.ca.gov/sites/default/files/spf/docs/forms-publications/state-appointee.pdf) | Elect CalPERS membership if your exempt appointment qualifies. The timing of your election affects your membership start date. | Within 90 days recommended |
+| [Cal Employee Connect (CEC)](https://connect.sco.ca.gov/) | View paystubs, download W-2s, update your address, and enroll in direct deposit. Save your first paystub to register. | After first paycheck |
+| [Long-Term Disability Insurance](https://benefits.calhr.ca.gov/state-employees/insurance/group-long-term-disability/) | Optional disability insurance for eligible excluded employees. Enrollment includes Accident Insurance and, if eligible, Critical Illness Insurance. | Anytime, optional |
+| [Supplemental Life Insurance](https://benefits.calhr.ca.gov/state-employees/insurance/basic-group-term-life-insurance/) | Purchase additional life insurance if eligible. | Review upon hire |
+| [Savings Plus](https://www.savingsplusnow.com/) | Save for retirement through a 401(k), 457(b), or both. | Anytime, optional |
+| [Pretax Parking Reimbursement](https://benefits.calhr.ca.gov/state-employees/work-resources/third-party-pre-tax-parking-reimbursement-account-program/) | Set aside money before taxes for eligible parking expenses. | Anytime, optional |
+| [Pet Insurance](https://benefits.calhr.ca.gov/state-employees/insurance/pet-insurance/) | Purchase optional pet insurance through MetLife. | Anytime, optional |
+| [Our Promise](https://www.ourpromiseca.org/) | Make charitable donations through payroll deductions. | Optional |
+| [New Employee Survey](https://eservices.calhr.ca.gov/Survey/NewEmployee) | Voluntarily identify your disability and veteran status. | Upon hire, voluntary |
+| [Employee Demographic Surveys](https://eservices.calhr.ca.gov/Survey) | Voluntarily provide demographic information to help the state understand workforce representation. | Voluntary |
+
+# Current state employees joining ODI
+
+You may not need to complete all new employee forms. CalHR will confirm which forms apply to your appointment.
+
+| Form or benefit | Description | Due date |
+|---|---|---|
+| [Employee Action Request (STD. 686)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std686.pdf) | Complete if your personal information or tax withholding elections change, or as directed by HR. | First day, if applicable |
+| Emergency Information (CalHR 157) | Update your emergency contact information. Provided by CalHR. | First day |
+| [Designation of Person(s) Authorized to Receive Warrants (STD. 243)](https://www.documents.dgs.ca.gov/dgs/fmc/pdf/std243.pdf) | Update your existing designation, if needed. | First week, optional |
+| Departmental policy review | Review and acknowledge applicable ODI policies. | First week |
+| [Annual Leave/Sick Leave and Vacation Election (CalHR 875)](https://www.calhr.ca.gov/wp-content/uploads/sites/361/2025/05/calhr-875.pdf) | Review your leave options if eligible to change programs. | First week, if applicable |
+| Benefits enrollment | Review your health, dental, vision, cash options, and other benefits if your eligibility changes. | Within 60 days of eligibility |
+| [State-Appointee Election](https://www.calpers.ca.gov/sites/default/files/spf/docs/forms-publications/state-appointee.pdf) | Complete if your new exempt appointment qualifies for optional CalPERS membership. | Within 90 days recommended |
+| [Cal Employee Connect](https://connect.sco.ca.gov/) | Review your account, email address, and direct deposit information. | First week |
+| [New Employee Survey](https://eservices.calhr.ca.gov/Survey/NewEmployee) | Voluntarily identify your disability and veteran status. | Voluntary |
+
+Employees moving into excluded positions should also review their eligibility for long-term disability, life insurance, and CoBen benefits.
+
+# Student assistants
+
+Student assistants employed through University Enterprises, Inc. (UEI) complete employment and payroll forms directly with UEI.
+
+The Talent Team will provide instructions for ODI-specific forms, policies, and training.
+
+Civil service student assistants will receive applicable onboarding instructions from CalHR.
